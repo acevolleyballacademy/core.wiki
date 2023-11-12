@@ -1,6 +1,6 @@
 #### Coach
 - able to assign levels
-> 1,2,3,4,5-Position, 6-Position, 7-Position, 8-Position, 9-Position
+> 1, 2, 3, 4, 5-Position, 6-Position, 7-Position, 8-Position, 9-Position
 - able to move players from waitlist to mainlist and vice versa
 - albe to contact all players registering to an event via email / app
 
