@@ -1,4 +1,4 @@
-## App that lets players create a personal account / profile
+## Players create a personal account / profile
 - each acc / profile has a level and a/or role
 > roles: Coach, Organizer, Admin, Player - https://github.com/acevolleyballacademy/core/wiki/ROLES
 ### Account 
