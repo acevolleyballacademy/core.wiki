@@ -3,8 +3,10 @@
 > roles: Coach, Organizer, Admin, Player - https://github.com/acevolleyballacademy/core/wiki/ROLES
 ### Account 
 - sign-in via google or email
+- email confirmation
 - has to have a strong password
 - visible profile picture
+
 
 App HOMAPAGE
 
