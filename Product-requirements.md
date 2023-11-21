@@ -7,7 +7,3 @@
 - has to have a strong password
 - visible profile picture
 
-
-App HOMAPAGE
-
-
