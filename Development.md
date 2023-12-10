@@ -13,13 +13,13 @@
 ##### Badge
 - m:n relation with User
 ## *Future/Wanted*
+*We want a production-ready API!* 💯 
 - [ ] Adding security to the API
 	- [ ] Https
 	- [ ] User authentication
 		- OAuth - Google, Facebook
 		- Roles
 - [ ] Nginx for the load balancing
-- [ ] Nginx for load balancing
 # iOS
 ## Frontend 
 - Swift + SwiftUI
