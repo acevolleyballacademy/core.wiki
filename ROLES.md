@@ -1,5 +1,5 @@
 #### Owner? Bossman? idfk
-jacky jacky - can assign roles and everything more
+- jacky jacky - can assign roles and everything more
 
 #### Coach
 - able to assign levels
