@@ -17,5 +17,5 @@
 - `Automations:`
 - `send an email / notification if a player registers to an event ( NEW: put event into google calendar? )`
 - `send an automatic email if a player is waitlisted or mainlisted`
-- `send an email - feedback to training / games
+- `send an email - feedback survey to training / games`
 - NEW: check-in / check-out for ORGS and Coaches - check-in players that arrive, check-out players that paid cash / card
