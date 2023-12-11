@@ -1,3 +1,6 @@
+#### Owner? Bossman? idfk
+jacky jacky - can assign roles and everything more
+
 #### Coach
 - able to assign levels
 > 1, 2, 3, 4, 5-Position, 6-Position, 7-Position, 8-Position, 9-Position
