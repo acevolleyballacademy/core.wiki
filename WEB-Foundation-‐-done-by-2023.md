@@ -4,7 +4,7 @@
 - has to have a strong password
 - visible profile picture
 
-### Player profile
+### `Player profile`
 - must have visible and clear profile picture
 - level - no more promo, instead just have an EXP bar from 0 / 10? and have a wall of comment section for Coaches and ORGS to give feedback on performance and how to improve
 - role - if there is one
