@@ -4,6 +4,14 @@
 - has to have a strong password
 - visible profile picture
 
+### `Home Page`
+- www.ace-vba.com same as this i guess
+- welcoming mood
+- "special events add"
+- intro + info, system - how we work and what are our goals? idk
+- nav bar - home, events, about us, our system and more more more
+- left top side - profile, account settings? 
+
 ### `Player profile`
 - must have visible and clear profile picture
 - level - no more promo, instead just have an EXP bar from 0 / 10? and have a wall of comment section for Coaches and ORGS to give feedback on performance and how to improve
