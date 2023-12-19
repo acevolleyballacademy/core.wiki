@@ -18,6 +18,8 @@
 - role - if there is one
 - history of attended events - flag flaked events
 
+##### Levels
+
 ### `ROLES`
 https://github.com/acevolleyballacademy/core/wiki/ROLES
 
@@ -49,3 +51,5 @@ https://github.com/acevolleyballacademy/core/wiki/ROLES
 - Open the event
 - Sees the current mainlist and waitlist - including the slots left for posts (game 6+)
 - Event info
+
+
