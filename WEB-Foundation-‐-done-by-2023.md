@@ -18,7 +18,7 @@
 - role - if there is one
 - history of attended events - flag flaked events
 
-##### Levels
+##### Levels - https://github.com/acevolleyballacademy/core/wiki/NEW-LEVELING-SYSTEM-%E2%80%90-24.12.
 
 ### `ROLES`
 https://github.com/acevolleyballacademy/core/wiki/ROLES
