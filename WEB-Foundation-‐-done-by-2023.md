@@ -53,4 +53,9 @@ https://github.com/acevolleyballacademy/core/wiki/ROLES
 - Sees the current mainlist and waitlist - including the slots left for posts (game 6+)
 - Event info
 
+### all users page
+- all players have access?
+- page that cosists of all users
+- filter by role / level 
+- sort by name / account creation / last login 
 
