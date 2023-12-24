@@ -1,5 +1,8 @@
 #### NEW Leveling System
 - each player will have 2 types of levels - mixed and mens / womens
+- level TBD automatically to new players / accounts
+- level INVALID account to players with invalid profile picture
+- UKR / RU players will have to write their name in Latin alphabet
 - level 1-4 will be overall 
 - level 5+ will be set on roles (OH - Level 5, 6, 7 etc)
 - coaches only will be able to assign and change levels **BUT players should be to pick their primary and secondary role**
