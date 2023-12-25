@@ -1,11 +1,11 @@
 ### `Account creating`
-- sign-in via google or email
+- email
 - email confirmation
 - has to have a strong password
 - visible profile picture
 
 ### `Home Page`
-- www.ace-vba.com same as this i guess
+- www.ace-vba.com
 - welcoming mood
 - "special events add"
 - intro + info, system - how we work and what are our goals? idk
