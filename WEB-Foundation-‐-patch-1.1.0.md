@@ -17,9 +17,9 @@ Registration form NEW: specific role spots - example: Game Level 6+ = 2 slots fo
 - Sees the current mainlist and waitlist - including the slots left for posts (game 6+)
 - NEW: put event into google calendar
 
-### Notifications
+### `Notifications`
 
-### News feed
+### `News feed`
 - New Page
 
 ##### Events management - ORGS and Coaches - split up roles
