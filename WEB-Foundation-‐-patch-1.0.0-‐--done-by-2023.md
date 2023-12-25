@@ -33,7 +33,8 @@ https://github.com/acevolleyballacademy/core/wiki/ROLES
 
 ##### Events creating - only for Admins
 - create new events, duplicate old events, delete events
-- edit events name, description, capacity, waitlist, time and location + exact entrance link
+- edit events name, description, capacity, waitlist, time and location / exact entrance link
+
 
 ##### Events for players
 - Open the event
