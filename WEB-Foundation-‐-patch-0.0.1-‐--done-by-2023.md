@@ -29,10 +29,8 @@ https://github.com/acevolleyballacademy/core/wiki/ROLES
 - event templates
 - event name, description, capacity, waitlist, time and location + exact entrance link, "wall" ("facebook" wall to chat about the event?)
 - History of events
-- Registration form: Name / Email + more features
-- NEW: specific role spots - example: Game Level 6+ = 2 slots for setters / 4 slots for OH / 4 slots for MB / 2 slots for OP etc
 - Automations:
-* send an email / notification if a player registers to an event ( NEW: put event into google calendar? )
+* send an email / notification if a player registers to an event
 * send an automatic email if a player is waitlisted or mainlisted
 
 ##### Events creating - only for Admins
