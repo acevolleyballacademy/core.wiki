@@ -8,9 +8,9 @@
 - www.ace-vba.com
 - welcoming mood
 - "special events add"
-- intro + info, system - how we work and what are our goals? idk
+- intro + how we work and what are our goals
 - nav bar - home, events, about us, our system and more more more
-- left top side - profile, account settings? 
+- left top side - profile, account settings
 
 ### `Player profile`
 - must have visible and clear profile picture
