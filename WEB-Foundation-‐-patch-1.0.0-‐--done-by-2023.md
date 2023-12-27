@@ -8,12 +8,8 @@
 - www.ace-vba.com
 - welcoming mood 
 - "special events add"
-- intro + how we work and what are our goals
-> Welcome to Ace Volleyball Academy, the first open volleyball club in Prague for players of all ages, nationalities, and skill levels. 
+- intro + how we work and what are our goals - https://docs.google.com/document/d/1POv31GLwI67vOgyU8BvlUtkgTmunf8pnZHfdNEsU3OI/edit?usp=sharing
 
-> Whether you're a trainee just starting out or an elite player looking for a new challenge, we have something for everyone. 
-
-> Our mission is to provide a fun and inclusive environment yet easily accessible for all players to improve their skills, make new friends, and compete at their desired level. Come join us and discover the thrill of volleyball!
 
 ### `Player profile`
 - must have visible and clear profile picture
@@ -24,7 +20,7 @@
 ### `NEW Leveling System`
 - each player will have 2 types of levels - mixed and mens / womens
 - level TBD automatically to new players / accounts
-- level INVALID account to players with invalid profile picture (admins will give)
+- level INVALID account to players with invalid profile picture (admins will give) if a player receveices this badge, they also get an email - https://docs.google.com/document/d/1LX-kdlAS95l0_P0-JoQAO3Wo4UnYC4eACSQoA_F68cU/edit?usp=sharing
 - UKR / RU players will have to write their name in Latin alphabet
 - level 1-4 will be overall 
 - level 5+ will be set on roles (OH - Level 5, 6, 7 etc)
@@ -91,8 +87,13 @@
 - same as www.ace-vba.com
 - event name, description, capacity, waitlist, time and location + exact entrance link
 - Automations:
-* send an email / notification if a player registers to an event
-* send an automatic email if a player is waitlisted or mainlisted
+
+- send an email if a player registers to an event - https://docs.google.com/document/d/1EZMSH2wIfGPAIU5IJHydq9K9stUWzZI-6Pu8-DXBKwI/edit?usp=sharing
+
+- send an email if a player registers to an event on waitlist - https://docs.google.com/document/d/1JM4lZCVRywyreDU1gYNErUn5GHX3k4IIvUkarFfVFa4/edit?usp=sharing
+
+- send an automatic email if a player is waitlisted or mainlisted
+https://docs.google.com/document/d/1js3aMbMaN_BCnTRfUwa_GPRxJyGR5wrQZIn_syRii_Y/edit?usp=sharing
 
 ##### Events creating - Admins
 - create new events, duplicate old events, delete events
