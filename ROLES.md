@@ -1,4 +1,4 @@
-#### `Owner? TBD`
+#### Owner
 - Jacky, assign roles, do anything, godlike powers
 
 #### `Coach`
