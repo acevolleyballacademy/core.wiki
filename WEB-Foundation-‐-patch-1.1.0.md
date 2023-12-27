@@ -8,6 +8,24 @@
 ### `Leveling System`
 - after each level change / update the player should be notified!!
 
+### `Roles seperation`
+
+#### Coach
+- able to assign levels
+- able to comment on players "leveling sheet"
+- able to move players from waitlist to mainlist and vice versa
+- able to contact all players registering to an event via email / app
+
+#### Organizer
+- able to move players from waitlist to mainlist and vice versa
+- able to comment on players "leveling sheet"
+- able to contact all players registering to an event via email / app
+
+#### Admin
+- able to create, post, edit, delete events
+- able to post pictures
+- able to move players from waitlist to mainlist and vice versa
+- able to contact all players registering to an event via email / app
 
 ### `Events`
 - event templates
