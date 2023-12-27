@@ -6,11 +6,14 @@
 
 ### `Home Page`
 - www.ace-vba.com
-- welcoming mood
+- welcoming mood 
 - "special events add"
 - intro + how we work and what are our goals
-- nav bar - home, events, about us, our system and more more more
-- left top side - profile, account settings
+> Welcome to Ace Volleyball Academy, the first open volleyball club in Prague for players of all ages, nationalities, and skill levels. 
+
+> Whether you're a trainee just starting out or an elite player looking for a new challenge, we have something for everyone. 
+
+> Our mission is to provide a fun and inclusive environment yet easily accessible for all players to improve their skills, make new friends, and compete at their desired level. Come join us and discover the thrill of volleyball!
 
 ### `Player profile`
 - must have visible and clear profile picture
