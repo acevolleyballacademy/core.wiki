@@ -5,6 +5,9 @@
 - have a wall of comment section for Coaches and ORGS to give feedback on performance and how to improve
 - history of attended events - flag flaked events
 
+### `NEW Leveling System`
+- after each level change / update the player should be notified!!
+
 ### `Events`
 - event templates
 Registration form NEW: specific role spots - example: Game Level 6+ = 2 slots for setters / 4 slots for OH / 4 slots for MB / 2 slots for OP etc
