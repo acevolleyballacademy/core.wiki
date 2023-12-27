@@ -44,13 +44,6 @@ Registration form NEW: specific role spots - example: Game Level 6+ = 2 slots fo
 ### `News feed`
 - New Page
 
-##### Events management - ORGS and Coaches - split up roles
-- able to waitlist and mainlist players
-- able to email all events participants at once
-- open and close registration 
-- NEW: check-in / check-out for ORGS and Coaches - check-in players that arrive, check-out players that paid cash / card
-- NEW: able to comment / post on event (like commenting on a facebook event etc) - edit: maybe just on app, no need on web rn
-
 ### All Users Page
 - filter by role / level 
 - sort by name / account creation / last login
