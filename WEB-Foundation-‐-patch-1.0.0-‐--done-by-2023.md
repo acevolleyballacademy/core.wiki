@@ -20,6 +20,7 @@
 ### `NEW Leveling System`
 - each player will have 2 types of levels - mixed and mens / womens
 - level TBD automatically to new players / accounts
+- any level update, exp bar change, level update, position change - email - https://docs.google.com/document/d/11ts1zqOR0dwj15SB-OnXXjnvjZgUF4txj6izaqs_SHo/edit?usp=sharing
 - level INVALID account to players with invalid profile picture (admins will give) if a player receveices this badge, they also get an email - https://docs.google.com/document/d/1LX-kdlAS95l0_P0-JoQAO3Wo4UnYC4eACSQoA_F68cU/edit?usp=sharing
 - UKR / RU players will have to write their name in Latin alphabet
 - level 1-4 will be overall 
