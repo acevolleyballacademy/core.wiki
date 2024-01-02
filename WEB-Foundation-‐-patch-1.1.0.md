@@ -36,7 +36,7 @@ Registration form NEW: specific role spots - example: Game Level 6+ = 2 slots fo
 * send an automatic email if a player is waitlisted or mainlisted
 - NEW: able to comment / post on event (like commenting on a facebook event etc) - edit: maybe just on app, no need on web rn
 - send an email - feedback survey to training / games
-- Sees the current mainlist and waitlist - including the slots left for posts (game 6+)
+- Sees the current mainlist and waitlist - including the slots left for positions (game 6+)
 - NEW: put event into google calendar
 
 ### `Notifications`
