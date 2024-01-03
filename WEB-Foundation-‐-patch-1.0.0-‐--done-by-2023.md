@@ -2,6 +2,7 @@
 - email
 - **email confirmation**
 - has to have a strong password
+- require phone number - private just for coaches
 - visible profile picture
 
 ### `Home Page`
