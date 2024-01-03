@@ -83,6 +83,4 @@ https://docs.google.com/document/d/1js3aMbMaN_BCnTRfUwa_GPRxJyGR5wrQZIn_syRii_Y/
 ### All Users Page
 - only admin
 - page that cosists of all users
-- filter by role / level 
-- sort by name / account creation / last login 
 
