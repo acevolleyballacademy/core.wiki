@@ -83,6 +83,7 @@
 - able to contact all players registering to an event via email
 - able to move players from waitlist to mainlist and vice versa
 - able to contact all players registering to an event via email / app
+- check-in / check-out https://ibb.co/q0WC0zB
 
 ### `Events`
 - same as www.ace-vba.com
