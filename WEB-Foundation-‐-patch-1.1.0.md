@@ -3,12 +3,16 @@
 
 ### `Player profile`
 - have a wall of comment section for Coaches and ORGS to give feedback on performance and how to improve
+- each level will have a "comment section" (name it better plz) for coaches to give advice to players to level up, the player should be able to react to each comment / advice
 - history of attended events - flag flaked events
 
 ### `Leveling System`
 - after each level change / update the player should be notified!!
 
 ### `Roles seperation`
+
+#### Owner
+- Jacky, assign roles, do anything, godlike powers
 
 #### Coach
 - able to assign levels
