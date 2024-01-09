@@ -65,6 +65,12 @@ https://docs.google.com/document/d/1-PXvgMZjE0J_n9rrurzKEmTOpVx40rfIeR6UiFJ5C4s/
 - event name, description, capacity, waitlist, time and location + exact entrance link
 - Automations:
 
+DISCORD: notification to text chanels
+- new player joins website
+- player registeres to a game
+- player registeres to a training
+- player registeres to a special event
+
 - send an email if a player registers to an event - https://docs.google.com/document/d/1EZMSH2wIfGPAIU5IJHydq9K9stUWzZI-6Pu8-DXBKwI/edit?usp=sharing
 
 - send an email if a player registers to an event on waitlist - https://docs.google.com/document/d/1JM4lZCVRywyreDU1gYNErUn5GHX3k4IIvUkarFfVFa4/edit?usp=sharing
