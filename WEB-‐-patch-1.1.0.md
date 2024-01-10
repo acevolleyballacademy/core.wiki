@@ -1,50 +1,63 @@
+## patch 1.1.0
+- bug fixes
+- NEW: notification centre
+- player profile updates
+- role seperation
+- events updates
+
 ### `Account creating`
-- google sign up
+- [ ] google sign up
 
 ### `Player profile`
-- have a wall of comment section for Coaches and ORGS to give feedback on performance and how to improve
-- each level will have a "comment section" (name it better plz) for coaches to give advice to players to level up, the player should be able to react to each comment / advice
-- history of attended events - flag flaked events
+- [ ] have a wall of comment section for Coaches and ORGS to give feedback on performance and how to improve
+- [ ] history of attended events - flag flaked events
+
+### `Player Badges`
+- [ ] Student - TIMER: each student has to show a valid ISIC / some student certificate from the  school, which will expire at the end of the school year, Admins will assign after ISIC verification - PRIVATE only admins can see
 
 ### `Leveling System`
-- after each level change / update the player should be notified!!
+- [ ] after each level change / update the player should be notified
 
 ### `Roles seperation`
 
 #### Owner
 - Jacky, assign roles, do anything, godlike powers
+- [ ] able to assign Coaches / ORGs to events - Trainings can contain up to 2 Coaches
 
 #### Coach
-- able to assign levels
-- able to comment on players "leveling sheet"
-- able to move players from waitlist to mainlist and vice versa
-- able to contact all players registering to an event via email / app
+- [x] able to assign levels
+- [ ] able to comment on players "leveling sheet"
+- [ ] register to an event as a Coach / Player
+- [x] able to move players from waitlist to mainlist and vice versa
+- [ ] able to contact all players registering to an event via email / app
+- [ ] coaches can unlock / lock players Mens / Womens Volleyball Level
 
 #### Organizer
-- able to move players from waitlist to mainlist and vice versa
-- able to comment on players "leveling sheet"
-- able to contact all players registering to an event via email / app
+- [x] able to move players from waitlist to mainlist and vice versa
+- [ ] register to an event as an ORG / Player or BOTH
+- [ ] able to comment on players "leveling sheet"
+- [ ] able to contact all players registering to an event via email / app
 
 #### Admin
-- able to create, post, edit, delete events
-- able to post pictures
-- able to move players from waitlist to mainlist and vice versa
-- able to contact all players registering to an event via email / app
+- [x] able to create, post, edit, delete events
+- [x] able to move players from waitlist to mainlist and vice versa
+- [x] able to contact all players registering to an event via email / app
 
 ### `Events`
-- event templates
-- duplicate old events
-Registration form NEW: specific role spots - example: Game Level 6+ = 2 slots for setters / 4 slots for OH / 4 slots for MB / 2 slots for OP etc
-- "wall" ("facebook" wall to chat about the event?)
-- Automations:
-* send an email / notification if a player registers to an event
-* send an automatic email if a player is waitlisted or mainlisted
-- NEW: able to comment / post on event (like commenting on a facebook event etc) - edit: maybe just on app, no need on web rn
-- send an email - feedback survey to training / games
-- Sees the current mainlist and waitlist - including the slots left for positions (game 6+)
-- NEW: put event into google calendar
+- [ ] event templates
+- [ ] Coaches and ORGs will now have a posibility to sign up to an event as their role + as a player. If they sign-up to an event as a Coach or an ORG they will get all notifications about the event - registers, unregisters, waitlists, mainlists, comments and questions - otherwise no notifications from the event.
+- [ ] new slot for coaches and ORGs - each event will have an extra slot for Coaches / ORGs to register into or Jacky will place them there.
+- [ ] duplicate old events
+- [ ] Registration form NEW: specific role spots - example: Game Level 6+ = 2 slots for setters / 4 slots for OH / 4 slots for MB / 2 slots for OP etc
+- [ ] "wall" ("facebook" wall to chat about the event?)
+- [ ] able to comment / post on event
+- [ ] send an email - feedback survey to training / games
+- [ ] put event into google calendar
 
-### `Notifications`
+### `Notifications` - same as facebook
+- instead of Discord
+- [ ] Coach / ORGs receive notifications when a player joins their event, unregisters, comments etc - THEIR EVENT
+- [ ] Players receive notification when - level is updated, EXP bar udpated, Coach comments, any changes basically
 
 ### `News feed`
 - New Page
