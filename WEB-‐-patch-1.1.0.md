@@ -49,18 +49,12 @@
 - [ ] new slot for coaches and ORGs - each event will have an extra slot for Coaches / ORGs to register into or Jacky will place them there.
 - [ ] duplicate old events
 - [ ] Registration form NEW: specific role spots - example: Game Level 6+ = 2 slots for setters / 4 slots for OH / 4 slots for MB / 2 slots for OP etc
-- [ ] "wall" ("facebook" wall to chat about the event?)
-- [ ] able to comment / post on event
-- [ ] send an email - feedback survey to training / games
-- [ ] put event into google calendar
+- [ ] "wall" ("facebook" wall to chat about the event) - able to comment / post on event
 
 ### `Notifications` - same as facebook
 - instead of Discord
 - [ ] Coach / ORGs receive notifications when a player joins their event, unregisters, comments etc - THEIR EVENT
 - [ ] Players receive notification when - level is updated, EXP bar udpated, Coach comments, any changes basically
-
-### `News feed`
-- New Page
 
 ### All Users Page
 - filter by role / level 
