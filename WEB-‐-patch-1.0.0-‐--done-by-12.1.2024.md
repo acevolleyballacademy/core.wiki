@@ -49,7 +49,10 @@ https://docs.google.com/document/d/1-PXvgMZjE0J_n9rrurzKEmTOpVx40rfIeR6UiFJ5C4s/
 - [x] able to create, post, edit, delete events
 - [x] able to move players from waitlist to mainlist and vice versa
 - [ ] able to contact all players registering to an event via email
-- [ ] check-in / check-out https://ibb.co/q0WC0zB
+- [ ] drop box for admin
+- default - going
+- dropbox - check-in / check-out / no-show
+ https://ibb.co/q0WC0zB
 
 #### Player - everyone
 - [x] able to sign up on events
@@ -62,9 +65,6 @@ https://docs.google.com/document/d/1-PXvgMZjE0J_n9rrurzKEmTOpVx40rfIeR6UiFJ5C4s/
 - [x] same as www.ace-vba.com
 - [x] event name, description, capacity, waitlist, time and location + exact entrance link
 - [ ] add venues
-- [ ] drop box for admin
-- default - going
-- dropbox - check-in / check-out / no-show
 
 - Automations:
 
