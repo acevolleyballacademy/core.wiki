@@ -33,6 +33,7 @@
 
 ### `Events`
 - event templates
+- duplicate old events
 Registration form NEW: specific role spots - example: Game Level 6+ = 2 slots for setters / 4 slots for OH / 4 slots for MB / 2 slots for OP etc
 - "wall" ("facebook" wall to chat about the event?)
 - Automations:
