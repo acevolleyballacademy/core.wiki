@@ -68,7 +68,7 @@ https://docs.google.com/document/d/1-PXvgMZjE0J_n9rrurzKEmTOpVx40rfIeR6UiFJ5C4s/
 
 - Automations:
 
-[ ] DISCORD: notification to text chanels
+- [ ] DISCORD: notification to text chanels
 - new player joins website
 - player registeres to a game
 - player registeres to a training
