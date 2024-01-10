@@ -30,7 +30,7 @@
 - [x] level 5+ will be set on positions
 - [x] coaches only will be able to assign and change levels **BUT players should be to pick their primary and secondary role after level 5**
 - [x] levels will have "Experience Bars" - 0-10
-- [ ] coaches can unlock / lock players Mens / Womens Volleyball Level
+
 
 ##### MIXED volleyball level
 - [ ] roles set depending on gender - **male** - CHOICES - OH / OP / MB - level 5+
