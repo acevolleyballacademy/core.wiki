@@ -32,8 +32,8 @@
 - [ ] level colors
 
 ##### MIXED volleyball level
-- [ ] roles set depending on gender - **male** - CHOICES - OH / OP / MB - level 5+
-- [ ] roles set depending on gender - **female** - all choices, but they will be leveled accordignly - level 5+
+- [x] roles set depending on gender - **male** - CHOICES - OH / OP / MB - level 5+
+- [x] roles set depending on gender - **female** - all choices, but they will be leveled accordignly - level 5+
 
 ##### Men's / Women's volleyball level
 - [ ] individual level -> Mens' volleyball level / Womens' volleyball level
