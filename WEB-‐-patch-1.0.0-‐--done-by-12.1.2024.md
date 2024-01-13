@@ -10,6 +10,7 @@
 ### `Home Page`
 - [ ] www.ace-vba.com
 - [x] intro + how we work and what are our goals - https://docs.google.com/document/d/1POv31GLwI67vOgyU8BvlUtkgTmunf8pnZHfdNEsU3OI/edit?usp=sharing
+- [ ] log-in / log-out button
 
 ### `Player profile`
 - [x] level - no more promo, instead just have an EXP bar from 0 / 10 
