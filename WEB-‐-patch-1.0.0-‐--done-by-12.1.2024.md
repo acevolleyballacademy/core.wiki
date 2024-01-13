@@ -19,8 +19,8 @@
 
 ### `NEW Leveling System`
 - [x] each player will have 2 types of levels - mixed and mens / womens
-- [ ] level TBD automatically to new players / accounts
-- [ ] level 0 -> level TBD
+- [x] level TBD automatically to new players / accounts
+- [x] level 0 -> level TBD
 - [ ] any level update, exp bar change, level update, position change - email - https://docs.google.com/document/d/11ts1zqOR0dwj15SB-OnXXjnvjZgUF4txj6izaqs_SHo/edit?usp=sharing
 - [ ] level INVALID account to players with invalid profile picture (admins will give) if a player receveices this badge, they also get an email - https://docs.google.com/document/d/1LX-kdlAS95l0_P0-JoQAO3Wo4UnYC4eACSQoA_F68cU/edit?usp=sharing
 - UKR / RU players will have to write their name in Latin alphabet
@@ -29,7 +29,7 @@
 - [x] coaches only will be able to assign and change levels **BUT players should be to pick their primary and secondary role after level 5**
 - [x] levels will have "Experience Bars" - 0-10
 - [ ] level bug fixes
-- [ ] level colors
+- [x] level colors
 
 ##### MIXED volleyball level
 - [x] roles set depending on gender - **male** - CHOICES - OH / OP / MB - level 5+
@@ -45,7 +45,10 @@ https://docs.google.com/document/d/1-PXvgMZjE0J_n9rrurzKEmTOpVx40rfIeR6UiFJ5C4s/
 ### `ROLES`
 
 #### Admin
-- [x] able to create, post, edit, delete events
+- [x] able to create events
+- [x] post events
+- [ ] edit events
+- [ ] delete events
 - [x] able to move players from waitlist to mainlist and vice versa
 - [ ] able to contact all players registering to an event via email
 - [ ] drop box for admin
@@ -57,8 +60,8 @@ https://docs.google.com/document/d/1-PXvgMZjE0J_n9rrurzKEmTOpVx40rfIeR6UiFJ5C4s/
 - [x] able to sign up on events
 
 ### `Badges`
-- [ ] Age - to determine if they pay for Adult price or U15 - Automatically assigned / calculated - PRIVATE - only admins can see
-- [ ] Gender - to determine which 2nd volleyball level they get
+- [x] Age - to determine if they pay for Adult price or U15 - Automatically assigned / calculated - PRIVATE - only admins can see
+- [x] Gender - to determine which 2nd volleyball level they get
 
 ### `Events`
 - [x] same as www.ace-vba.com
@@ -84,7 +87,7 @@ https://docs.google.com/document/d/1js3aMbMaN_BCnTRfUwa_GPRxJyGR5wrQZIn_syRii_Y/
 - [x] create new events, delete events
 - [x] edit events name, description, capacity, waitlist, time and location / exact entrance link
 - [ ] no blanks in creating events
-- [ ] different picture for types of events - Training / Game / AVA OpenCup / AVA OpenGym / APA
+- [x] different picture for types of events - Training / Game / AVA OpenCup / AVA OpenGym / APA
 
 ##### Events for players
 - [x] Open the event
