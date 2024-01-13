@@ -9,7 +9,6 @@
 
 ### `Home Page`
 - [ ] www.ace-vba.com
-- [ ] special events ad
 - [x] intro + how we work and what are our goals - https://docs.google.com/document/d/1POv31GLwI67vOgyU8BvlUtkgTmunf8pnZHfdNEsU3OI/edit?usp=sharing
 
 ### `Player profile`
