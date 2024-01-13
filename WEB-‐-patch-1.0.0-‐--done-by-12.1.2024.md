@@ -2,15 +2,15 @@
 - [x] email
 - [ ] email confirmation - required
 - [ ] has to have a strong password
-- [ ] require phone number - private just for coaches - required
-- [ ] date of birth - required
+- [x] require phone number - private just for coaches - required
+- [x] date of birth - required
 - [ ] profile picture required
-- [ ] gender - required
+- [x] gender - required
 
 ### `Home Page`
 - [ ] www.ace-vba.com
 - [ ] special events ad
-- [ ] intro + how we work and what are our goals - https://docs.google.com/document/d/1POv31GLwI67vOgyU8BvlUtkgTmunf8pnZHfdNEsU3OI/edit?usp=sharing
+- [x] intro + how we work and what are our goals - https://docs.google.com/document/d/1POv31GLwI67vOgyU8BvlUtkgTmunf8pnZHfdNEsU3OI/edit?usp=sharing
 
 ### `Player profile`
 - [x] level - no more promo, instead just have an EXP bar from 0 / 10 
