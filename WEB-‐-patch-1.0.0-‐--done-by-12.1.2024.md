@@ -64,7 +64,7 @@ https://docs.google.com/document/d/1-PXvgMZjE0J_n9rrurzKEmTOpVx40rfIeR6UiFJ5C4s/
 ### `Events`
 - [x] same as www.ace-vba.com
 - [x] event name, description, capacity, waitlist, time and location + exact entrance link
-- [ ] add venues
+- [x] add venues
 
 - Automations:
 
