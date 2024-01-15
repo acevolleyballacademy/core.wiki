@@ -17,6 +17,7 @@
 - [x] 2 levels
 - [x] history of attended events
 - [ ] let them change cover picture
+- [ ] account settings
 
 ### `NEW Leveling System`
 - [x] each player will have 2 types of levels - mixed and mens / womens
