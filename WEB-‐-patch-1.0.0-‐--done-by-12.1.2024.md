@@ -48,8 +48,8 @@ https://docs.google.com/document/d/1-PXvgMZjE0J_n9rrurzKEmTOpVx40rfIeR6UiFJ5C4s/
 #### Admin
 - [x] able to create events
 - [x] post events
-- [ ] edit events
-- [ ] delete events
+- [x] edit events
+- [x] delete events
 - [x] able to move players from waitlist to mainlist and vice versa
 - [ ] able to contact all players registering to an event via email
 - [ ] drop box for admin
@@ -87,7 +87,7 @@ https://docs.google.com/document/d/1js3aMbMaN_BCnTRfUwa_GPRxJyGR5wrQZIn_syRii_Y/
 ##### Events creating - Admins
 - [x] create new events, delete events
 - [x] edit events name, description, capacity, waitlist, time and location / exact entrance link
-- [ ] no blanks in creating events
+- [x] no blanks in creating events
 - [x] different picture for types of events - Training / Game / AVA OpenCup / AVA OpenGym / APA
 
 ##### Events for players
