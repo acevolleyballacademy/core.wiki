@@ -30,7 +30,7 @@
 - [x] level 5+ will be set on positions
 - [x] coaches only will be able to assign and change levels **BUT players should be to pick their primary and secondary role after level 5**
 - [x] levels will have "Experience Bars" - 0-10
-- [ ] level bug fixes
+- [x] level bug fixes
 - [x] level colors
 
 ##### MIXED volleyball level
@@ -38,7 +38,7 @@
 - [x] roles set depending on gender - **female** - all choices, but they will be leveled accordignly - level 5+
 
 ##### Men's / Women's volleyball level
-- [ ] individual level -> Mens' volleyball level / Womens' volleyball level
+- [x] individual level -> Mens' volleyball level / Womens' volleyball level
 - [x] 2 positions - player can pick primary and secondary role - coach will assign a level to those roles IN Men's / Women's volleyball criterium
 - [x] players HAVE TO know 5-1
 
