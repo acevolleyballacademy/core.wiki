@@ -1,3 +1,6 @@
+### `Overall WEB`
+- [ ] font - "work sans semi"
+
 ### `Account Registration`
 - [x] email
 - [ ] email confirmation - required
@@ -11,6 +14,8 @@
 - [ ] www.ace-vba.com
 - [x] intro + how we work and what are our goals - https://docs.google.com/document/d/1POv31GLwI67vOgyU8BvlUtkgTmunf8pnZHfdNEsU3OI/edit?usp=sharing
 - [ ] log-in / log-out button
+- [ ] EVENTS button
+- [ ] PROFILE button
 
 ### `Player profile`
 - [x] level - no more promo, instead just have an EXP bar from 0 / 10 
@@ -32,6 +37,8 @@
 - [x] levels will have "Experience Bars" - 0-10
 - [x] level bug fixes
 - [x] level colors
+- [ ] if a player picks a primary position, that position will be removed from secondary
+- [ ] disclaimer for players - players cant change positions, have to ask admins to change it for them
 
 ##### MIXED volleyball level
 - [x] roles set depending on gender - **male** - CHOICES - OH / OP / MB - level 5+
@@ -47,6 +54,7 @@ https://docs.google.com/document/d/1-PXvgMZjE0J_n9rrurzKEmTOpVx40rfIeR6UiFJ5C4s/
 ### `ROLES`
 
 #### Admin
+- [ ] visible badge
 - [x] able to create events
 - [x] post events
 - [x] edit events
