@@ -21,7 +21,7 @@
 ### `Roles seperation`
 
 #### Owner
-- Jacky, assign roles, do anything, godlike powers
+- [ ] Jacky, assign roles, do anything, godlike powers
 - [ ] able to assign Coaches / ORGs to events - Trainings can contain up to 2 Coaches
 
 #### Coach
