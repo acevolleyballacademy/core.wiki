@@ -4,6 +4,7 @@
 - player profile updates
 - role seperation
 - events updates
+- registration form
 
 ### `Account creating`
 - [ ] google sign up
@@ -56,6 +57,10 @@
 - [ ] Coach / ORGs receive notifications when a player joins their event, unregisters, comments etc - THEIR EVENT
 - [ ] Players receive notification when - level is updated, EXP bar udpated, Coach comments, any changes basically
 
-### All Users Page
+### `Registration form`
+- [ ] a form after a player registers for an event
+- [ ] button "Events" or "Homepage"
+
+### `All Users Page`
 - filter by role / level 
 - sort by name / account creation / last login
