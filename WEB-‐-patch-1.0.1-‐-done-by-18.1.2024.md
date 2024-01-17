@@ -7,6 +7,7 @@
 
 ### `Home Page`
 - [ ] www.ace-vba.com
+- [ ] events on landing page - cant join
 - [ ] EVENTS button
 - [ ] PROFILE button
 
