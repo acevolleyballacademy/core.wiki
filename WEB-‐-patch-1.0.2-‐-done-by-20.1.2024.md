@@ -13,6 +13,7 @@
 
 ### `Events`
 - [ ] edit venues
+- [ ] profile picture of players visible on event
 
 ### All Users Page
 - [ ] sort by date of registration
