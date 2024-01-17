@@ -22,7 +22,13 @@
 - [ ] level INVALID account to players with invalid profile picture (admins will give) if a player receveices this badge, they also get an email - https://docs.google.com/document/d/1LX-kdlAS95l0_P0-JoQAO3Wo4UnYC4eACSQoA_F68cU/edit?usp=sharing
 
 - [ ] if a player picks a primary position, that position will be removed from secondary
-- [ ] disclaimer for players - players cant change positions, have to ask admins to change it for them
+- [ ] pop-up - disclaimer for players - players cant change positions, have to ask admins to change it for them
+
+- **Disclaimer: Position Selection in Ace Volleyball Academy**
+
+**Final Selection:** Your chosen position is final upon selection. You cannot change it yourself once confirmed.
+**Admin Approval for Changes:** To request a position change, contact an Ace Volleyball Academy administrator. Only they can make changes.
+
 
 https://docs.google.com/document/d/1-PXvgMZjE0J_n9rrurzKEmTOpVx40rfIeR6UiFJ5C4s/edit?usp=sharing
 
