@@ -1,5 +1,4 @@
 ## patch 1.0.1
-- bug fixes
 
 ### `Overall WEB`
 - [ ] font - "work sans semi"
