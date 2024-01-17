@@ -13,6 +13,9 @@
 ### `Player profile`
 - [ ] account settings
 
+### `Events`
+- [ ] Events sorted by date of the event, not date of the edit / creation of the event
+
 ### `NEW Leveling System`
 - [ ] any level update, exp bar change, level update, position change - email - https://docs.google.com/document/d/11ts1zqOR0dwj15SB-OnXXjnvjZgUF4txj6izaqs_SHo/edit?usp=sharing
 
