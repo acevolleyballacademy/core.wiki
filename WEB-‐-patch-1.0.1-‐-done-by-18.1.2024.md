@@ -9,7 +9,7 @@
 - [ ] www.ace-vba.com
 - [ ] events on landing page - cant join
 - [ ] EVENTS button
-- [ ] PROFILE button
+- [ ] LOGIN / REGISTER button
 
 ### `Player profile`
 - [ ] account settings
