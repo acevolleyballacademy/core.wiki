@@ -37,6 +37,9 @@ https://docs.google.com/document/d/1-PXvgMZjE0J_n9rrurzKEmTOpVx40rfIeR6UiFJ5C4s/
 #### Admin
 - [x] visible badge
 
+#### Admin Dashboard
+- [ ] add "past events" - players shouldnt be able to interact with past events
+
 - Automations:
 
 - [ ] DISCORD: notification to text chanels
