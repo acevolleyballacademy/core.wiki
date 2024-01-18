@@ -11,9 +11,9 @@
 
 ### `Home Page`
 - [ ] www.ace-vba.com
-- [ ] events on landing page - cant join
-- [ ] EVENTS button
-- [ ] LOGIN / REGISTER button
+- [x] events on landing page - cant join
+- [x] EVENTS button
+- [x] LOGIN / REGISTER button
 
 ### `Player profile`
 - [ ] account settings
