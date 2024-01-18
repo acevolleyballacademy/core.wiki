@@ -6,6 +6,13 @@
 ### `Player profile`
 - [ ] let them change cover picture
 
+### `Event`
+- [ ] Close / Open Registration
+
+### `Event creating`
+- [ ] calendar - able to select only upcoming dates 
+- [ ] calendar - calculates the lenght of the event as well
+
 ### `NEW Leveling System`
 - [ ] any level update, exp bar change, level update, position change - email - https://docs.google.com/document/d/11ts1zqOR0dwj15SB-OnXXjnvjZgUF4txj6izaqs_SHo/edit?usp=sharing
 
