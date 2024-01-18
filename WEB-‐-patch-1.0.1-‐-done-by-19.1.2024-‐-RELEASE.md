@@ -3,7 +3,6 @@
 ### `Account Registration`
 - [ ] email confirmation - required
 - [ ] password confirmation
-- [ ] profile picture required
 
 ### `Home Page`
 - [ ] www.ace-vba.com
