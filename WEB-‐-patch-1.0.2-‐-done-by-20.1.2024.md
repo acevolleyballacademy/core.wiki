@@ -5,7 +5,6 @@
 
 ### `Player profile`
 - [ ] let them change cover picture
-- [ ] profile picture required
 
 ### `NEW Leveling System`
 - [ ] any level update, exp bar change, level update, position change - email - https://docs.google.com/document/d/11ts1zqOR0dwj15SB-OnXXjnvjZgUF4txj6izaqs_SHo/edit?usp=sharing
@@ -22,8 +21,6 @@
  https://ibb.co/q0WC0zB
 
 ### All Users Page
-- [ ] sort by date of registration
-- [ ] sort by date of last signup
 - [ ] sort by name
 - [ ] sort by level
 
