@@ -20,9 +20,9 @@
 ### `Events`
 - [x] Events sorted by date of the event, not date of the edit / creation of the event
 - [ ] update venues https://docs.google.com/spreadsheets/d/1Kk3xm8y_h8NH0VmMnxClPuY6rNsoXH80GhjE_7aeAQ4/edit?usp=sharing
-- [ ] profile picture of players visible on event
+- [x] profile picture of players visible on event
 - [ ] if a player picks a primary position, that position will be removed from secondary
-- [ ] pop-up - disclaimer for players - players cant change positions, have to ask admins to change it for them
+- [x] pop-up - disclaimer for players - players cant change positions, have to ask admins to change it for them
 
 - **Disclaimer: Position Selection in Ace Volleyball Academy**
 
