@@ -1,5 +1,9 @@
 ## patch 1.0.1
 
+### `BUGS`
+- [ ] joining events sometimes it kicks the user out instantly
+- [ ] changing / uploading profile picture only to your own account
+
 ### `Account Registration`
 - [ ] email confirmation - required
 - [ ] password confirmation
@@ -14,7 +18,7 @@
 - [ ] account settings
 
 ### `Events`
-- [ ] Events sorted by date of the event, not date of the edit / creation of the event
+- [x] Events sorted by date of the event, not date of the edit / creation of the event
 - [ ] update venues https://docs.google.com/spreadsheets/d/1Kk3xm8y_h8NH0VmMnxClPuY6rNsoXH80GhjE_7aeAQ4/edit?usp=sharing
 - [ ] profile picture of players visible on event
 - [ ] if a player picks a primary position, that position will be removed from secondary
