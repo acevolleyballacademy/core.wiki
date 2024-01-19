@@ -1,8 +1,8 @@
 ## patch 1.0.1
 
 ### `BUGS`
-- [ ] joining events sometimes it kicks the user out instantly
-- [ ] changing / uploading profile picture only to your own account
+- [x] joining events sometimes it kicks the user out instantly
+- [x] changing / uploading profile picture only to your own account
 
 ### `Account Registration`
 - [ ] email confirmation - required
@@ -58,7 +58,3 @@ https://docs.google.com/document/d/1js3aMbMaN_BCnTRfUwa_GPRxJyGR5wrQZIn_syRii_Y/
 ### All Users Page
 - [ ] sort by date of registration
 - [ ] sort by date of last signup
-
-
-
-
