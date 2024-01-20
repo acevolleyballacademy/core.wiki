@@ -3,6 +3,7 @@
 ### `BUGS`
 - [x] joining events sometimes it kicks the user out instantly
 - [x] changing / uploading profile picture only to your own account
+- [ ] cant change pfp at all
 
 ### `Account Registration`
 - [ ] email confirmation - required
