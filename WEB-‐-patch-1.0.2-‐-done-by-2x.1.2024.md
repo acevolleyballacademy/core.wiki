@@ -22,7 +22,7 @@
 
 #### Admin
 - [ ] able to contact all players registering to an event via email
-- [ ] drop box for admin
+- [x] drop box for admin
 - default - going
 - dropbox - check-in / check-out / no-show
  https://ibb.co/q0WC0zB
