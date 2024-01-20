@@ -18,6 +18,8 @@
 
 ### `Player profile`
 - [ ] account settings
+- [ ] level invalid
+- [ ] level 5+
 
 ### `Events`
 - [x] Events sorted by date of the event, not date of the edit / creation of the event
