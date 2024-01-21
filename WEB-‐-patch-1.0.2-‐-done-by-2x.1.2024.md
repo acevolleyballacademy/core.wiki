@@ -5,6 +5,8 @@
 
 ### `Player profile`
 - [ ] let them change cover picture
+- [ ] email confirmation
+
 
 ### `Event`
 - [ ] Close / Open Registration
