@@ -50,11 +50,11 @@ https://docs.google.com/document/d/1-PXvgMZjE0J_n9rrurzKEmTOpVx40rfIeR6UiFJ5C4s/
 - player registeres to a training
 - player picks levels
 
-- [ ] send an email if a player registers to an event - https://docs.google.com/document/d/1EZMSH2wIfGPAIU5IJHydq9K9stUWzZI-6Pu8-DXBKwI/edit?usp=sharing
+- [x] send an email if a player registers to an event - https://docs.google.com/document/d/1EZMSH2wIfGPAIU5IJHydq9K9stUWzZI-6Pu8-DXBKwI/edit?usp=sharing
 
-- [ ] send an email if a player registers to an event on waitlist - https://docs.google.com/document/d/1JM4lZCVRywyreDU1gYNErUn5GHX3k4IIvUkarFfVFa4/edit?usp=sharing
+- [x] send an email if a player registers to an event on waitlist - https://docs.google.com/document/d/1JM4lZCVRywyreDU1gYNErUn5GHX3k4IIvUkarFfVFa4/edit?usp=sharing
 
-- [ ] send an email if a player is waitlisted or mainlisted
+- [x] send an email if a player is waitlisted or mainlisted
 https://docs.google.com/document/d/1js3aMbMaN_BCnTRfUwa_GPRxJyGR5wrQZIn_syRii_Y/edit?usp=sharing
 
 ### All Users Page
