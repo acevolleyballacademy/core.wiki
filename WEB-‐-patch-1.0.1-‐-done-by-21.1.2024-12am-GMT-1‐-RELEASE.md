@@ -65,3 +65,6 @@ https://docs.google.com/document/d/1js3aMbMaN_BCnTRfUwa_GPRxJyGR5wrQZIn_syRii_Y/
 ### `Footer`
 - [ ] socials links
 - [ ] main contacts
+- Jacky Nguyen
+- 775918035
+- ace.vba0@gmail.com
