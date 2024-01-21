@@ -3,11 +3,10 @@
 ### `BUGS`
 - [x] joining events sometimes it kicks the user out instantly
 - [x] changing / uploading profile picture only to your own account
-- [ ] no waitlist choice
-- [ ] cant assign levels!!
+- [x] no waitlist choice
+- [x] cant assign levels!!
 
 ### `Account Registration`
-- [ ] email confirmation
 - [ ] password confirmation
 - [ ] enter just birth year, easier for players + for us = badges will be just U18 or Adults instead of exact years
 
@@ -42,7 +41,7 @@ https://docs.google.com/document/d/1-PXvgMZjE0J_n9rrurzKEmTOpVx40rfIeR6UiFJ5C4s/
 - [x] visible badge
 
 #### Admin Dashboard
-- [ ] add "past events" - players shouldnt be able to interact with past events
+- [x] add "past events" - players shouldnt be able to interact with past events
 
 - Automations:
 
