@@ -8,7 +8,6 @@
 
 ### `Account Registration`
 - [ ] password confirmation
-- [ ] enter just birth year, easier for players + for us = badges will be just U18 or Adults instead of exact years
 
 ### `Home Page`
 - [ ] www.ace-vba.com
