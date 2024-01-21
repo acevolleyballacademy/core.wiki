@@ -3,11 +3,11 @@
 ### `BUGS`
 - [x] joining events sometimes it kicks the user out instantly
 - [x] changing / uploading profile picture only to your own account
-- [ ] cant change pfp
 - [ ] no waitlist choice
+- [ ] cant assign levels!!
 
 ### `Account Registration`
-- [ ] email confirmation - required
+- [ ] email confirmation
 - [ ] password confirmation
 - [ ] enter just birth year, easier for players + for us = badges will be just U18 or Adults instead of exact years
 
@@ -24,7 +24,7 @@
 
 ### `Events`
 - [x] Events sorted by date of the event, not date of the edit / creation of the event
-- [ ] update venues https://docs.google.com/spreadsheets/d/1Kk3xm8y_h8NH0VmMnxClPuY6rNsoXH80GhjE_7aeAQ4/edit?usp=sharing
+- [x] update venues https://docs.google.com/spreadsheets/d/1Kk3xm8y_h8NH0VmMnxClPuY6rNsoXH80GhjE_7aeAQ4/edit?usp=sharing
 - [x] profile picture of players visible on event
 - [ ] if a player picks a primary position, that position will be removed from secondary
 - [x] pop-up - disclaimer for players - players cant change positions, have to ask admins to change it for them
