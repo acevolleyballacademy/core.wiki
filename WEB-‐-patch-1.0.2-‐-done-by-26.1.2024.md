@@ -42,6 +42,7 @@
  https://ibb.co/q0WC0zB
 
 ### `All Users Page`
+- [ ] profile picture
 - [ ] sort by name
 - [ ] sort by level
 - [ ] sort by date of last signup
