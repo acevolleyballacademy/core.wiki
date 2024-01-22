@@ -73,6 +73,8 @@
 ### `All Users Page`
 - [ ] filter by role / level 
 - [ ] sort by name / account creation / last login
+- [ ] delete user
+- [ ] block email
 
 ### `Our System` - NEW DESIGN
 - [ ] explanation about our leveling system, our events, etc
