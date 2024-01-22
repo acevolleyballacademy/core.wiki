@@ -1,7 +1,7 @@
 ## patch 1.0.2
 
 ### `Overall WEB`
-- [ ] font - "work sans semi"
+- [ ] font on the whole web - "work sans semi"
 
 ### `Player profile`
 - [ ] let them change cover picture
@@ -15,10 +15,6 @@
 
 ### `Player Badges`
 - [ ] Student - TIMER: each student has to show a valid ISIC / some student certificate from the  school, which will expire at the end of the school year, Admins will assign after ISIC verification - PRIVATE only admins can see
-
-### `Event creating`
-- [ ] calendar - able to select only upcoming dates 
-- [ ] calendar - calculates the lenght of the event as well
 
 ### `Leveling System`
 - [ ] any level update, exp bar change, level update, position change - email - https://docs.google.com/document/d/11ts1zqOR0dwj15SB-OnXXjnvjZgUF4txj6izaqs_SHo/edit?usp=sharing
