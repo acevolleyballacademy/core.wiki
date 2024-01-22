@@ -7,6 +7,7 @@
 - events updates
 - registration form
 - our system
+- a form to be able to send "mass-emails" to everyone
 
 ### `Account creating`
 - [ ] google sign up
@@ -33,19 +34,18 @@
 - [ ] able to comment on players "leveling sheet"
 - [ ] register to an event as a Coach / Player
 - [x] able to move players from waitlist to mainlist and vice versa
-- [ ] able to contact all players registering to an event via email / app
-- [ ] 
+- [ ] a form to be able to send "mass-emails" to players registered to an event
 
 #### Organizer
 - [x] able to move players from waitlist to mainlist and vice versa
 - [ ] register to an event as an ORG / Player or BOTH
 - [ ] able to comment on players "leveling sheet"
-- [ ] able to contact all players registering to an event via email / app
+- [ ] a form to be able to send "mass-emails" to players registered to an event
 
 #### Admin
 - [x] able to create, post, edit, delete events
 - [x] able to move players from waitlist to mainlist and vice versa
-- [x] able to contact all players registering to an event via email / app
+- [ ] a form to be able to send "mass-emails" to players registered to an event
 
 ### `Events` - NEW DESIGN
 - [ ] Coaches and ORGs will now have a posibility to sign up to an event as their role + as a player. If they sign-up to an event as a Coach or an ORG they will get all notifications about the event - registers, unregisters, waitlists, mainlists, comments and questions - otherwise no notifications from the event.
@@ -58,7 +58,7 @@
 ### `Notifications` - same as facebook
 - instead of Discord
 - [ ] Coach / ORGs receive notifications when a player joins their event, unregisters, comments etc - THEIR EVENT
-- [ ] Players receive notification when - level is updated, EXP bar udpated, Coach comments, any changes basically
+- [ ] Players receive notification when - level is updated, EXP bar udpated, Coach comments, new events are out, any changes basically
 
 ### `Registration form`
 - [ ] a form after a player registers for an event
