@@ -8,6 +8,10 @@
 
 ### `Account Registration`
 - [ ] password confirmation
+- [ ] phone number - pop-up: 
+
+- Privacy Notice for Phone Numbers
+Please note that your phone number is confidential and will not be visible to anyone except the coaches and organizers of Ace Volleyball Academy. We use this information solely to contact you if necessary for academy-related matters. Your privacy is important to us.
 
 ### `Home Page`
 - [ ] www.ace-vba.com
@@ -17,6 +21,10 @@
 
 ### `Player profile`
 - [ ] account settings
+- change name
+- change year of birth
+- change phone number
+- change password
 - [ ] add "level invalid"
 - [ ] level 5 -> level 5+
 
