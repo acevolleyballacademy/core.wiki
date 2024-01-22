@@ -25,7 +25,6 @@ Please note that all your personal information, including your age, phone number
 - change year of birth
 - change phone number
 - change password
-- [ ] add "level invalid"
 - [ ] level 5 -> level 5+
 - [ ] beginner level -> overall level
 - [ ] when a player level 5+ is picking out their positions - there is still "individual level" instead of "mens / womens volleyball level", change it there as well plz so we dont create confusion
@@ -55,7 +54,7 @@ https://docs.google.com/document/d/1-PXvgMZjE0J_n9rrurzKEmTOpVx40rfIeR6UiFJ5C4s/
 
 - Automations:
 
-- [ ] DISCORD: notification to text chanels
+- [x] DISCORD: notification to text chanels
 - new player joins website
 - player registeres to a game
 - player registeres to a training
