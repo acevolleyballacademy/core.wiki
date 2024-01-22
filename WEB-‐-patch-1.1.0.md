@@ -26,8 +26,8 @@
 ### `Roles seperation`
 
 #### Owner
-- [ ] Jacky, assign roles, do anything, godlike powers
-- [ ] able to assign Coaches / ORGs to events - Trainings can contain up to 2 Coaches
+- [ ] Jacky, assign roles, badges, do anything, godlike powers
+- [ ] able to assign Coaches / ORGs to events
 
 #### Coach
 - [x] able to assign levels
@@ -54,6 +54,10 @@
 - [ ] Registration form NEW: specific role spots - example: Game Level 6+ = 2 slots for setters / 4 slots for OH / 4 slots for MB / 2 slots for OP etc
 - [ ] "wall" ("facebook" wall to chat about the event) - able to comment / post on event
 - [ ] Add a guest
+
+### `Event creating`
+- [ ] calendar - able to select only upcoming dates 
+- [ ] calendar - calculates the lenght of the event as well
 
 ### `Notifications` - same as facebook
 - instead of Discord
