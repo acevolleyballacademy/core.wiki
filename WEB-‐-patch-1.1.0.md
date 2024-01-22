@@ -71,5 +71,5 @@
 ### `Our System` - NEW DESIGN
 - [ ] explanation about our leveling system, our events, etc
 
-### `About US`
+### `About US` - NEW DESIGN
 - [ ] page about us
