@@ -28,6 +28,7 @@ Please note that all your personal information, including your age, phone number
 - [ ] add "level invalid"
 - [ ] level 5 -> level 5+
 - [ ] beginner level -> overall level
+- [ ] when a player level 5+ is picking out their positions - there is still "individual level" instead of "mens / womens volleyball level", change it there as well plz so we dont create confusion
 
 ### `Events`
 - [x] Events sorted by date of the event, not date of the edit / creation of the event
