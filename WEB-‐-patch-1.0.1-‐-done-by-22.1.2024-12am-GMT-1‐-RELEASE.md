@@ -14,7 +14,7 @@
 Please note that all your personal information, including your age, phone number, and email address, is confidential and will not be visible to anyone except the coaches and organizers of Ace Volleyball Academy. This information is used solely for essential communication and academy-related matters. We value and protect your privacy.
 
 ### `Home Page`
-- [ ] www.ace-vba.com
+- [x] www.ace-vba.com
 - [x] events on landing page - cant join
 - [x] EVENTS button
 - [x] LOGIN / REGISTER button
@@ -62,7 +62,7 @@ https://docs.google.com/document/d/1-PXvgMZjE0J_n9rrurzKEmTOpVx40rfIeR6UiFJ5C4s/
 https://docs.google.com/document/d/1js3aMbMaN_BCnTRfUwa_GPRxJyGR5wrQZIn_syRii_Y/edit?usp=sharing
 
 ### All Users Page
-- [ ] sort by date of registration
+- [x] sort by date of registration
 
 ### `Footer`
 - [x] socials links
