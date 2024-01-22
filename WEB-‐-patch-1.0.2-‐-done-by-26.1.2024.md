@@ -10,6 +10,7 @@
 
 ### `Event`
 - [ ] Close / Open Registration
+- [ ] Able to kick players - email
 
 ### `Event creating`
 - [ ] calendar - able to select only upcoming dates 
