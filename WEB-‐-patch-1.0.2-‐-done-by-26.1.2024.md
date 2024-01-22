@@ -8,6 +8,7 @@
 - [ ] email confirmation
 - [ ] admin has to be able to see the players info: email
 - [ ] enter just birth year, easier for players + for us = badges will be just U18 or Adults instead of exact years
+- [ ] nickname
 
 ### `Event`
 - [ ] Close / Open Registration
