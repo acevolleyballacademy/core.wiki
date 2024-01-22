@@ -20,11 +20,6 @@ Please note that all your personal information, including your age, phone number
 - [x] LOGIN / REGISTER button
 
 ### `Player profile`
-- [ ] account settings
-- change name
-- change year of birth
-- change phone number
-- change password
 - [x] level 5 -> level 5+
 - [x] beginner level -> overall level
 - [x] when a player level 5+ is picking out their positions - there is still "individual level" instead of "mens / womens volleyball level", change it there as well plz so we dont create confusion
@@ -33,7 +28,6 @@ Please note that all your personal information, including your age, phone number
 - [x] Events sorted by date of the event, not date of the edit / creation of the event
 - [x] update venues https://docs.google.com/spreadsheets/d/1Kk3xm8y_h8NH0VmMnxClPuY6rNsoXH80GhjE_7aeAQ4/edit?usp=sharing
 - [x] profile picture of players visible on event
-- [ ] if a player picks a primary position, that position will be removed from secondary
 - [x] turn venues into links
 - [x] pop-up - disclaimer for players - players cant change positions, have to ask admins to change it for them
 
@@ -69,7 +63,6 @@ https://docs.google.com/document/d/1js3aMbMaN_BCnTRfUwa_GPRxJyGR5wrQZIn_syRii_Y/
 
 ### All Users Page
 - [ ] sort by date of registration
-- [ ] sort by date of last signup
 
 ### `Footer`
 - [x] socials links
