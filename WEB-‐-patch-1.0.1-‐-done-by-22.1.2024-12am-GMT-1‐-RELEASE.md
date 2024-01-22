@@ -10,7 +10,7 @@
 - [ ] password confirmation
 - [ ] phone number - pop-up: 
 
-- Privacy Notice for Phone Numbers
+- **Privacy Notice for Phone Numbers:**
 Please note that your phone number is confidential and will not be visible to anyone except the coaches and organizers of Ace Volleyball Academy. We use this information solely to contact you if necessary for academy-related matters. Your privacy is important to us.
 
 ### `Home Page`
