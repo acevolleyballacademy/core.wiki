@@ -55,6 +55,7 @@
 - [ ] "wall" ("facebook" wall to chat about the event) - able to comment / post on event
 - [ ] Add a guest
 - [ ] visible "age / status" badge of players without having to open their profiles
+- [ ] edit button ON the event
 
 ### `Event creating`
 - [ ] calendar - able to select only upcoming dates 
