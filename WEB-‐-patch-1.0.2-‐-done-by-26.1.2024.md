@@ -24,12 +24,15 @@
 ### `ROLES`
 
 #### Admin
+- [ ] Admin dashboard - Events -> Past Events
+- have dates next to the events
+- sort events chronologically reversed - most recent past event on top / oldest event at the bottom
 - [x] drop box for admin
 - default - going
 - dropbox - check-in / check-out / no-show
  https://ibb.co/q0WC0zB
 
-### All Users Page
+### `All Users Page`
 - [ ] sort by name
 - [ ] sort by level
 
