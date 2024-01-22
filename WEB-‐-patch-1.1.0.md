@@ -67,7 +67,7 @@
 - [ ] filter by role / level 
 - [ ] sort by name / account creation / last login
 
-### `Our System`
+### `Our System` - NEW DESIGN
 - [ ] explanation about our leveling system, our events, etc
 
 ### `About US`
