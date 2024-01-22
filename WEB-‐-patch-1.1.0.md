@@ -1,15 +1,17 @@
 ## patch 1.1.0
 - bug fixes
 - NEW: notification centre
+- NEW: Our System
 - player profile updates
 - role seperation
 - events updates
 - registration form
+- our system
 
 ### `Account creating`
 - [ ] google sign up
 
-### `Player profile`
+### `Player profile` - NEW DESIGN
 - [ ] have a wall of comment section for Coaches and ORGS to give feedback on performance and how to improve
 - [ ] history of attended events - flag flaked events
 
@@ -31,7 +33,7 @@
 - [ ] register to an event as a Coach / Player
 - [x] able to move players from waitlist to mainlist and vice versa
 - [ ] able to contact all players registering to an event via email / app
-- [ ] coaches can unlock / lock players Mens / Womens Volleyball Level
+- [ ] 
 
 #### Organizer
 - [x] able to move players from waitlist to mainlist and vice versa
@@ -44,13 +46,13 @@
 - [x] able to move players from waitlist to mainlist and vice versa
 - [x] able to contact all players registering to an event via email / app
 
-### `Events`
-- [ ] event templates
+### `Events` - NEW DESIGN
 - [ ] Coaches and ORGs will now have a posibility to sign up to an event as their role + as a player. If they sign-up to an event as a Coach or an ORG they will get all notifications about the event - registers, unregisters, waitlists, mainlists, comments and questions - otherwise no notifications from the event.
 - [ ] new slot for coaches and ORGs - each event will have an extra slot for Coaches / ORGs to register into or Jacky will place them there.
 - [ ] duplicate old events
 - [ ] Registration form NEW: specific role spots - example: Game Level 6+ = 2 slots for setters / 4 slots for OH / 4 slots for MB / 2 slots for OP etc
 - [ ] "wall" ("facebook" wall to chat about the event) - able to comment / post on event
+- [ ] Add a guest
 
 ### `Notifications` - same as facebook
 - instead of Discord
@@ -62,5 +64,11 @@
 - [ ] button "Events" or "Homepage"
 
 ### `All Users Page`
-- filter by role / level 
-- sort by name / account creation / last login
+- [ ] filter by role / level 
+- [ ] sort by name / account creation / last login
+
+### `Our System`
+- [ ] explanation about our leveling system, our events, etc
+
+### `About US`
+- [ ] page about us
