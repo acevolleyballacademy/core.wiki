@@ -17,7 +17,8 @@
 
 ### `Event`
 - [ ] Close / Open Registration
-- [ ] Able to kick players - email
+- [ ] able to kick players
+- [ ] able to open events by clicking on the picture
 
 ### `Player Badges`
 - [ ] Student - TIMER: each student has to show a valid ISIC / some student certificate from the  school, which will expire at the end of the school year, Admins will assign after ISIC verification - PRIVATE only admins can see
