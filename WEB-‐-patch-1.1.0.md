@@ -14,6 +14,7 @@
 ### `Player profile` - NEW DESIGN
 - [ ] have a wall of comment section for Coaches and ORGS to give feedback on performance and how to improve
 - [ ] history of attended events - flag flaked events
+- [ ] update UI - mens / womens level has to be visible but locked (motivation for the player to improve to level 5+)
 
 ### `Player Badges`
 - [ ] Student - TIMER: each student has to show a valid ISIC / some student certificate from the  school, which will expire at the end of the school year, Admins will assign after ISIC verification - PRIVATE only admins can see
