@@ -27,6 +27,7 @@ Please note that all your personal information, including your age, phone number
 - change password
 - [ ] add "level invalid"
 - [ ] level 5 -> level 5+
+- [ ] beginner level -> overall level
 
 ### `Events`
 - [x] Events sorted by date of the event, not date of the edit / creation of the event
