@@ -4,6 +4,11 @@
 - [ ] font on the whole web - "work sans semi"
 
 ### `Player profile`
+- [ ] account settings
+- change name
+- change year of birth
+- change phone number
+- change password
 - [ ] let them change cover picture
 - [ ] email confirmation
 - [ ] admin has to be able to see the players info: email
@@ -22,12 +27,15 @@
 
 - [ ] level INVALID account to players with invalid profile picture (admins will give) if a player receveices this badge, they also get an email - https://docs.google.com/document/d/1LX-kdlAS95l0_P0-JoQAO3Wo4UnYC4eACSQoA_F68cU/edit?usp=sharing
 
+- [ ] if a player picks a primary position, that position will be removed from secondary
+
 ### `ROLES`
 
 #### Admin
 - [ ] Admin dashboard - Events -> Past Events
 - have dates next to the events
 - sort events chronologically reversed - most recent past event on top / oldest event at the bottom
+
 - [x] drop box for admin
 - default - going
 - dropbox - check-in / check-out / no-show
@@ -36,6 +44,7 @@
 ### `All Users Page`
 - [ ] sort by name
 - [ ] sort by level
+- [ ] sort by date of last signup
 
 
 
