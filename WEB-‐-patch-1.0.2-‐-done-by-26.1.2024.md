@@ -9,17 +9,14 @@
 - change year of birth
 - change phone number
 - change password
-- [ ] let them change cover picture
 - [ ] email confirmation
-- [ ] admin has to be able to see the players info: email
 - [ ] enter just birth year, easier for players + for us = badges will be just U18 or Adults instead of exact years
-- [ ] nickname
+
 
 ### `Event`
-- [ ] Close / Open Registration
 - [ ] able to kick players
 - [ ] able to open events by clicking on the picture
-- [ ] picture of event "training" doesnt fit
+
 
 ### `Player Badges`
 - [ ] Student - TIMER: each student has to show a valid ISIC / some student certificate from the  school, which will expire at the end of the school year, Admins will assign after ISIC verification - PRIVATE only admins can see
@@ -34,20 +31,11 @@
 ### `ROLES`
 
 #### Admin
-- [ ] Admin dashboard - Events -> Past Events
-- have dates next to the events
-- sort events chronologically reversed - most recent past event on top / oldest event at the bottom
 
 - [x] drop box for admin
 - default - going
 - dropbox - check-in / check-out / no-show
  https://ibb.co/q0WC0zB
-
-### `All Users Page`
-- [ ] profile picture
-- [ ] sort by name
-- [ ] sort by level
-- [ ] sort by date of last signup
 
 
 
