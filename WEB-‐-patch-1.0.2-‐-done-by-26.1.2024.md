@@ -1,5 +1,11 @@
 ## patch 1.0.2
 
+### `bugs`
+- [x] position bug - terka
+- [x] cpacity bug - thai
+- [ ] email time bug - jacky
+- [ ] 8 positions on profile bug - jacky
+
 ### `Overall WEB`
 - [ ] font on the whole web - "work sans semi"
 
