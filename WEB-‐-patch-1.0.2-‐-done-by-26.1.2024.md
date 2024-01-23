@@ -5,6 +5,7 @@
 
 ### `Player profile`
 - [ ] account settings
+- change profile picture ( when clicked on profile picture on account, increase the size of the picture)
 - change name
 - change year of birth
 - change phone number
