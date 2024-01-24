@@ -3,14 +3,17 @@
 ### `bugs`
 - [x] position bug - terka
 - [x] cpacity bug - thai
-- [ ] email time bug - jacky
-- [ ] 8 positions on profile bug - jacky
+- [x] email time bug - jacky
+- [x] 8 positions on profile bug - jacky
 
 ### `Overall WEB`
 - [ ] font on the whole web - "work sans semi"
 
+### `HomePage`
+- [ ] chronologically sorted events
+
 ### `Player profile`
-- [ ] account settings
+- [x] account settings
 - change profile picture ( when clicked on profile picture on account, increase the size of the picture)
 - change name
 - change year of birth
@@ -44,5 +47,6 @@
 - dropbox - check-in / check-out / no-show
  https://ibb.co/q0WC0zB
 
-
+### `Admin Dashboard - users`
+- [ ] profile picture in users page
 
