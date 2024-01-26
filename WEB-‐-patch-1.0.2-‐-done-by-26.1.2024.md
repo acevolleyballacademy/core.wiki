@@ -26,6 +26,7 @@
 ### `Event`
 - [ ] able to kick players
 - [ ] able to open events by clicking on the picture
+- [ ] cancel event button - email
 
 
 ### `Player Badges`
