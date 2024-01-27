@@ -48,6 +48,6 @@
 - dropbox - check-in / check-out / no-show
  https://ibb.co/q0WC0zB
 
-### `Admin Dashboard - users`
-- [ ] profile picture in users page
+### `Admin Dashboard - events`
+- [ ] events -> past events
 
