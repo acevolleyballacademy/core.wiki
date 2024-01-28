@@ -11,7 +11,6 @@
 
 ### `Account creating`
 - [ ] google sign up
-- [ ] when a new player joins, let them 
 
 ### `Player profile` - NEW DESIGN
 - [ ] have a wall of comment section for Coaches and ORGS to give feedback on performance and how to improve
