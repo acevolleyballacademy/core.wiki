@@ -11,6 +11,7 @@
 
 ### `Account creating`
 - [ ] google sign up
+- [ ] when a new player joins, let them 
 
 ### `Player profile` - NEW DESIGN
 - [ ] have a wall of comment section for Coaches and ORGS to give feedback on performance and how to improve
@@ -19,7 +20,6 @@
 - [ ] level update history
 
 ### `Player Badges`
-- [ ] Student - TIMER: each student has to show a valid ISIC / some student certificate from the  school, which will expire at the end of the school year, Admins will assign after ISIC verification - PRIVATE only admins can see
 
 ### `Leveling System`
 - [ ] after each level change / update the player should be notified
