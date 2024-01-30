@@ -10,7 +10,7 @@
 - [ ] font on the whole web - "work sans semi"
 
 ### `HomePage`
-- [ ] chronologically sorted events
+- [x] chronologically sorted events
 
 ### `Player profile`
 - [x] account settings
