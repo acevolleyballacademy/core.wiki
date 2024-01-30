@@ -24,13 +24,13 @@
 
 
 ### `Event`
-- [ ] able to kick players
-- [ ] able to open events by clicking on the picture
+- [x] able to kick players
+- [x] able to open events by clicking on the picture
 - [ ] cancel event button - email - https://docs.google.com/document/d/1va4jWzjVLxWgeSwmrPo3LswBsWfMEkeNV9TRUDDZrYM/edit?usp=sharing
 
 
 ### `Player Badges`
-- [ ] Student - TIMER: each student has to show a valid ISIC / some student certificate from the  school, which will expire at the end of the school year, Admins will assign after ISIC verification - PRIVATE only admins can see
+- [x] Student - each student has to show a valid ISIC / some student certificate from the  school, which will expire at the end of the school year, Admins will assign after ISIC verification - PRIVATE only admins can see
 
 ### `Leveling System`
 - [ ] any level update, exp bar change, level update, position change - email - https://docs.google.com/document/d/11ts1zqOR0dwj15SB-OnXXjnvjZgUF4txj6izaqs_SHo/edit?usp=sharing
