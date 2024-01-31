@@ -19,8 +19,7 @@
 - change year of birth
 - change phone number
 - change password
-- [ ] email confirmation
-- [ ] enter just birth year, easier for players + for us = badges will be just U18 or Adults instead of exact years
+- [x] email confirmation
 
 
 ### `Event`
