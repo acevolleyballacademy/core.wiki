@@ -4,7 +4,6 @@
 - NEW: Our System
 - player profile updates
 - role seperation
-- events updates
 - registration form
 - our system
 - a form to be able to send "mass-emails" to everyone
