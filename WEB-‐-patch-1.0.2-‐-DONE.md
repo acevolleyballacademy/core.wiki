@@ -40,6 +40,6 @@
  https://ibb.co/q0WC0zB
 
 ### `Admin Dashboard - events`
-- [ ] events -> past events
-- [ ] only past events
+- [x] events -> past events
+- [x] only past events
 
