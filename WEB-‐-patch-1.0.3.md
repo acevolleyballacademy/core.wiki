@@ -8,9 +8,7 @@
 - [ ] font on the whole web - "work sans semi"
 
 ### `Registration`
-
 - [ ] enter just birth year, easier for players + for us = badges will be just U18 or Adults instead of exact years
-
 
 ### `Event`
 - [ ] Close / Open Registration
@@ -32,6 +30,7 @@
 - [ ] sort by level
 - [ ] sort by date of last signup
 
+- [ ] specific event page design update
 
 - [ ] if a player picks a primary position, that position will be removed from secondary
 
