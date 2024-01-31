@@ -4,6 +4,14 @@
 - [ ] admin has to be able to see the players info: email
 - [ ] nickname
 
+### `Overall WEB`
+- [ ] font on the whole web - "work sans semi"
+
+### `Registration`
+
+- [ ] enter just birth year, easier for players + for us = badges will be just U18 or Adults instead of exact years
+
+
 ### `Event`
 - [ ] Close / Open Registration
 - [ ] add bots
@@ -25,4 +33,5 @@
 - [ ] sort by date of last signup
 
 
+- [ ] if a player picks a primary position, that position will be removed from secondary
 
