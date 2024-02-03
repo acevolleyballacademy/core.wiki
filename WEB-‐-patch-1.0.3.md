@@ -20,8 +20,7 @@
 
 #### Admin
 - [ ] Past Events
-- have dates next to the events
-- sort events chronologically reversed - most recent past event on top / oldest event at the bottom
+- have ONLY dates next to the events
 
 
 ### `All Users Page`
