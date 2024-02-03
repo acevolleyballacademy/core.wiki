@@ -8,9 +8,6 @@
 - our system
 - a form to be able to send "mass-emails" to everyone
 
-### `Account creating`
-- [ ] google sign up
-
 ### `Player profile` - NEW DESIGN
 - [ ] have a wall of comment section for Coaches and ORGS to give feedback on performance and how to improve
 - [ ] history of attended events - flag flaked events
