@@ -11,7 +11,7 @@
 - [ ] enter just birth year, easier for players + for us = badges will be just U18 or Adults instead of exact years
 
 ### `Event`
-- [ ] Close / Open Registration
+- [ ]  automaticaly close registration off on the day of the event = signed up players cant "leave" BUT other players can still join the waitlist (the only way to leave is to contact a coach and tell them 
 - [ ] add bots
 - button for admins to add a bot
 - other players will see "annonymous player" with an ace logo
@@ -22,9 +22,7 @@
 - [ ] Past Events
 - have ONLY dates next to the events
 
-
 ### `All Users Page`
-- [ ] profile picture
 - [ ] sort by name
 - [ ] sort by level
 - [ ] sort by date of last signup
