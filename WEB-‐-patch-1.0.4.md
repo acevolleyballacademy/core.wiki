@@ -1,4 +1,4 @@
-## patch 1.0.3
+## patch 1.0.4
 
 ### `Event`
 
