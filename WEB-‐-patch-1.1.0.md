@@ -22,8 +22,8 @@
 ### `Roles seperation`
 
 #### Owner
-- [ ] Jacky, assign roles, badges, do anything, godlike powers
-- [ ] able to assign Coaches / ORGs to events
+- [x] Jacky, assign roles, badges, do anything, godlike powers
+- [x] able to assign Coaches / ORGs to events
 
 #### Coach
 - [x] able to assign levels
