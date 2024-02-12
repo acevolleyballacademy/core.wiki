@@ -20,7 +20,7 @@
 
 #### Admin
 - [ ] Past Events
-- have ONLY dates next to the events
+- [x] have ONLY dates next to the events
 
 ### `All Users Page`
 - [ ] sort by level
