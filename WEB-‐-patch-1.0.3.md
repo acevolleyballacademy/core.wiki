@@ -12,7 +12,7 @@
 
 ### `Event`
 - [ ]  automaticaly close registration off **on the day of the event** = signed up players cant "leave" BUT other players can still join the waitlist (the only way to leave is to contact a coach and tell them 
-- [ ] add bots
+- [x] add bots
 - button for admins to add a bot
 - other players will see "annonymous player" with an ace logo
 
