@@ -29,7 +29,3 @@
 - [ ] admin dashboard - users - view only
 - [ ] player profile - assign badge
 
-### `Player Profile`
-
-- [ ] history of attended events - flag flaked events
-
