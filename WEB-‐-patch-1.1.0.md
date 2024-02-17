@@ -49,10 +49,8 @@
 - [ ] duplicate old events
 - [ ] Registration form NEW: specific role spots - example: Game Level 6+ = 2 slots for setters / 4 slots for OH / 4 slots for MB / 2 slots for OP etc
 - [ ] "wall" ("facebook" wall to chat about the event) - able to comment / post on event
-- [ ] Add a guest
-- [ ] visible "age / status" badge of players without having to open their profiles
-- [ ] edit button ON the event
-- [ ] make age of player visible on the event for coach
+- [x] visible "age / status" badge of players without having to open their profiles
+- [x] make age of player visible on the event for coach
 
 ### `Event creating`
 - [ ] calendar - able to select only upcoming dates 
