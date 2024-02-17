@@ -12,7 +12,6 @@
 ### `ROLES - Coaches`
 - [ ] admin dashboard - past events - view only
 - [ ] admin dashboard - users - assign level only
-
 - [ ] player profile - assign level
 - [ ] player profile - verify email
 - [ ] player profile - assign badge
@@ -21,7 +20,6 @@
 ### `ROLES - ORG`
 - [ ] admin dashboard - past events - view only
 - [ ] admin dashboard - users - view only
-
 - [ ] player profile - verify email
 - [ ] player profile - assign badge
 - [ ] player profile - validate / invalidate profile ( make it one button only, invalidate or validate )
@@ -30,4 +28,8 @@
 - [ ] admin dashboard - past events - view only
 - [ ] admin dashboard - users - view only
 - [ ] player profile - assign badge
+
+### `Player Profile`
+
+- [ ] history of attended events - flag flaked events
 
