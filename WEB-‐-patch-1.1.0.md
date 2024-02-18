@@ -1,7 +1,8 @@
 ## patch 1.1.0
-- bug fixes
+- start syncing with Prochy and his app
 - NEW: notification centre
-- player profile updates
+- player profile
+- comment sections
 - role seperation
 - mass emailing
 
@@ -23,20 +24,14 @@
 #### Coach
 - [x] able to assign levels
 - [ ] able to comment on players "Coaches Corner"
-- [ ] register to an event as a Coach / Player
 - [x] able to move players from waitlist to mainlist and vice versa
-- [ ] a form to be able to send "mass-emails" to players registered to an event
 
 #### Organizer
 - [x] able to move players from waitlist to mainlist and vice versa
-- [ ] register to an event as an ORG / Player or BOTH
-- [ ] able to comment on players "Coaches Corner"
-- [ ] a form to be able to send "mass-emails" to players registered to an event
 
 #### Admin
 - [x] able to create, post, edit, delete events
 - [x] able to move players from waitlist to mainlist and vice versa
-- [ ] a form to be able to send "mass-emails" to players registered to an event
 
 ### `Events` - NEW DESIGN
 - [ ] "wall" ("facebook" wall to chat about the event) - able to comment / post on event (have to be registred to the event)
