@@ -10,6 +10,7 @@
 - [ ] have a wall of comment section for Coaches and ORGS to give feedback on performance and how to improve "Coaches Corner"
 - [ ] update UI - mens / womens level has to be visible but locked (motivation for the player to improve to level 5+)
 - [ ] level update history + the coach who updated it
+- [ ] event stats - how many games attended, how many trainggs etc
 
 ### `Player profile - Coaches Corner`
 - [ ] private, only Coaches, ORGs and the player can see
