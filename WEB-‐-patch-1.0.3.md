@@ -20,7 +20,7 @@
 ### `ROLES`
 
 #### Admin
-- [ ] Events -> Past Events
+- [x] Events -> Past Events
 - [x] have ONLY dates next to the events
 
 ### `All Users Page`
