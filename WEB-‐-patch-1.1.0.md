@@ -12,7 +12,7 @@
 - [ ] level update history + the coach who updated it
 - [ ] event stats - how many games attended, how many trainggs etc
 
-### `Player profile - Coaches Corner`
+#### Player profile - Coaches Corner
 - [ ] private, only Coaches, ORGs and the player can see
 - [ ] player can reply to the feedback (notification)
 
