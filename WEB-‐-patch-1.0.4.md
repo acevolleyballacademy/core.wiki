@@ -6,9 +6,6 @@
 - [x] ace logo is misplaced
 - [x] the bot should be counted in the events capacity counter
 
-### `Player profile level 5+`
-- [ ] if a player picks a primary position, that position will be removed from secondary
-
 
 ### `Event registration closing time`
 - [x] instead of just removing the "leave" button -> have a disclaimer that the event is closed, in case they cant make it to the event, contact the ORG or Coach reposible of the event
