@@ -2,7 +2,7 @@
 
 - [ ] let them change cover picture
 - [x] admin has to be able to see the players info: email
-- [ ] nickname
+
 
 ### `Overall WEB`
 - [ ] font on the whole web - "work sans semi"
@@ -24,7 +24,7 @@
 - [x] have ONLY dates next to the events
 
 ### `All Users Page`
-- [ ] search bar for names
+- [x] search bar for names
 
 - [x] "Profile Picture INVALID" account to players with invalid profile picture (admins will give) if a player receveices this badge, they also get an email - https://docs.google.com/document/d/1LX-kdlAS95l0_P0-JoQAO3Wo4UnYC4eACSQoA_F68cU/edit?usp=sharing
 
