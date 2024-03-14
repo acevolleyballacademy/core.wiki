@@ -4,17 +4,16 @@
 - player profile
 - comment sections
 - role seperation
-- mass emailing
 
 ### `Player profile` - NEW DESIGN
 - [ ] have a wall of comment section for Coaches and ORGS to give feedback on performance and how to improve "Coaches Corner"
 - [ ] update UI - mens / womens level has to be visible but locked (motivation for the player to improve to level 5+)
-- [ ] level update history + the coach who updated it
-- [ ] event stats - how many games attended, how many trainggs etc
+- [ ] event stats - how many and which events attended, how many events flaked
+- [x] event activity will stay the same
 
 #### Player profile - Coaches Corner
 - [ ] private, only Coaches, ORGs and the player can see
-- [ ] player can reply to the feedback (notification)
+- [ ] player can reply to coaches feedback (only the coach will receive a notification)
 
 ### `Roles seperation`
 
@@ -39,12 +38,6 @@
 - [x] visible "age / status" badge of players without having to open their profiles
 - [x] make age of player visible on the event for coach
 
-### `Event creating`
-- [ ] Coach / ORG templates - connect with accounts
-- Database with all the Coaches and ORGs
-- when Coach or ORG is assigned an event, their contact information and photo will be on the page of the event
-- when admin creates an event, they assign the Coaches and ORGs
-
 
 ### `Notifications` - same as facebook
 - instead of Discord
@@ -63,4 +56,4 @@
 
 ### `All Users Page`
 - [ ] filter by role
-- [ ] delete user (ban)
+- [ ] delete user (ban) - for owner role only
