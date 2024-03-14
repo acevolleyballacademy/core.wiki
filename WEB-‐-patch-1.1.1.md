@@ -14,12 +14,12 @@
 - [ ] pick level for events when creating
 
 - NEW: Leveling system registry - scenario - idea! will have to think it thru properly - consult w jacky
-`player X level 3 40%`
+- `player X level 3 40%`
 - if player x joins game 3, he will be mainlisted (as usual)
 - if player x joins game 2, he will be mainlisted (as usual)
 - if player x joins game 4+, he will be defaultly moved to waitlist by the system, and the only way for him to get into mainlist is be a coach or org
 
-`player y level 3 50%+`
+- `player y level 3 50%+`
 - if player x joins game 3, he will be mainlisted (as usual)
 - if player x joins game 2, he will be mainlisted (as usual)
 - if player x joins game 4, he will be mainlisted
