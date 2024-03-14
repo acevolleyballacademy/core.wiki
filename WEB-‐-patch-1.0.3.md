@@ -1,11 +1,8 @@
 ## patch 1.0.3
 
-- [ ] let them change cover picture
+- [x] let them change cover picture
 - [x] admin has to be able to see the players info: email
 
-
-### `Overall WEB`
-- [ ] font on the whole web - "work sans semi"
 
 ### `Registration`
 - [ ] enter just birth year, easier for players + for us = badges will be just U18 or Adults instead of exact years
