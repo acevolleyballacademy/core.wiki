@@ -10,6 +10,8 @@ patch 1.0.5
 ### `Registration`
 - [ ] enter just birth year, easier for players + for us = badges will be just U18 or Adults instead of exact years
 
-
 ### `Event`
 - [ ] player status in event - add flaked
+
+### `Advertisiment Banner on homepage`
+- [ ] advertisiment for a big event
