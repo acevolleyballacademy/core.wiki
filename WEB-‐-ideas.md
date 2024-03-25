@@ -6,4 +6,10 @@
 
 - [ ] review events
 
-- [ ] rewards system - solo leveling typa shit, inventory and u get items that u can use, free entries, tshirts, tapes, balls, etc
+- [ ] rewards system
+
+budes mit inventory na svym ucte, kam budes dostavat rewars ktery si muzes vyzvednout ci use
+
+rewards dostanes tim ze budes attend x events, nebudes flakeovat, vyhravat turnaje (po turnaji uz nebudou dostavat actual items, ale dostanou rewarss do jejich inventory na appce)
+
+rewards: sponzors items, free entries, tshirts, tapes, balls, etc etc
