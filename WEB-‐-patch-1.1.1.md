@@ -38,3 +38,7 @@
 
 ### `About US` - NEW DESIGN
 - [ ] page about us
+
+### `All Users Page`
+- [ ] filter by role
+- [ ] delete user (ban) - for owner role only
