@@ -46,8 +46,3 @@
 - [ ] Players receive notification when their level is updated or EXP bar updated
 - [ ] Players receive notification when a Coach comments on their wall
 - [ ] Players receive notification when new events are posted
-
-
-### `All Users Page`
-- [ ] filter by role
-- [ ] delete user (ban) - for owner role only
