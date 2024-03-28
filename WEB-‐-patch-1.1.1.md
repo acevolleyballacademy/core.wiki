@@ -13,6 +13,13 @@
 ### `Events Creating`
 - [ ] pick level for events when creating
 
+### `Player Profile`
+- [ ] have a wall of comment section for Coaches and ORGS to give feedback on performance and how to improve "Coaches Corner"
+
+#### Player profile - Coaches Corner
+- [ ] private, only Coaches, ORGs and the player can see
+- [ ] player can reply to coaches feedback (only the coach will receive a notification)
+
 - NEW: Leveling system registry - scenario - idea! will have to think it thru properly - consult w jacky
 
 `player X level 3 40%`
