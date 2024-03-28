@@ -10,10 +10,6 @@
 - [ ] event stats - how many and which events attended, how many events flaked
 - [x] event activity will stay the same
 
-#### Player profile - Coaches Corner
-- [ ] private, only Coaches, ORGs and the player can see
-- [ ] player can reply to coaches feedback (only the coach will receive a notification)
-
 ### `Roles seperation`
 
 #### Owner
@@ -22,7 +18,6 @@
 
 #### Coach
 - [x] able to assign levels
-- [ ] able to comment on players "Coaches Corner"
 - [x] able to move players from waitlist to mainlist and vice versa
 
 #### Organizer
@@ -33,9 +28,9 @@
 - [x] able to move players from waitlist to mainlist and vice versa
 
 ### `Events` - NEW DESIGN
-- [ ] "wall" ("facebook" wall to chat about the event) - able to comment / post on event (have to be registred to the event)
 - [x] visible "age / status" badge of players without having to open their profiles
 - [x] make age of player visible on the event for coach
+- [ ] button - send emails to all participants (mainlist only)
 
 
 ### `Notifications` - same as facebook
