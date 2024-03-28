@@ -6,7 +6,6 @@
 - role seperation
 
 ### `Player profile` - NEW DESIGN
-- [ ] update UI - mens / womens level has to be visible but locked (motivation for the player to improve to level 5+)
 - [ ] event stats - how many and which events attended, how many events flaked
 - [x] event activity will stay the same
 
