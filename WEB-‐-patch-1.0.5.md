@@ -19,6 +19,7 @@ patch 1.0.5
 ### `Event`
 - [ ] player status in event - add flaked
 - [ ] player status in event - remove "check-in" / check-out
+- [ ] make waitlist private
 
 ### `Advertisiment Banner on homepage`
 - [ ] advertisiment for a big event
