@@ -26,6 +26,3 @@ patch 1.0.5
 
 ### `Gallery Page`
 - [ ] via wix - meet up w Jacky
-
-### `Advertisiment Banner on homepage`
-- [ ] advertisiment for a big event
