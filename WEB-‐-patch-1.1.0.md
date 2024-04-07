@@ -5,6 +5,9 @@
 - comment sections
 - role seperation
 
+### `Advertisiment Banner on homepage`
+- [ ] advertisiment for a big event
+
 ### `Player profile` - NEW DESIGN
 - [ ] event stats - how many and which events attended, how many events flaked
 - [x] event activity will stay the same
