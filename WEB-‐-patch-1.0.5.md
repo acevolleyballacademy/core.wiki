@@ -10,7 +10,7 @@ patch 1.0.5
 - [ ] the positions make them stationary - one has to be primary and will stay on top, the other one will be secondary and will stay second
 
 ### `Player profile`
-- [ ] invalid age badge
+- [ ] invalid age badge update
 
 ### `Registration`
 - [ ] enter just birth year, easier for players
@@ -20,6 +20,12 @@ patch 1.0.5
 - [ ] player status in event - add flaked
 - [ ] player status in event - remove "check-in" / check-out
 - [ ] make waitlist private
+
+### `Our System Page`
+- [ ] via wix - meet up w Jacky
+
+### `Gallery Page`
+- [ ] via wix - meet up w Jacky
 
 ### `Advertisiment Banner on homepage`
 - [ ] advertisiment for a big event
