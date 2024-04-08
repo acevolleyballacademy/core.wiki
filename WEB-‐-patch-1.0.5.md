@@ -20,6 +20,10 @@ patch 1.0.5
 - [ ] player status in event - add flaked
 - [ ] player status in event - remove "check-in" / check-out
 - [ ] make waitlist private
+- [ ] when event is closed - disclaimer
+
+- Registration for the event is now closed for those already signed up. If you need to cancel your participation, please reach out directly to the coach or organizer. However, new players can still sign up.
+
 
 ### `Our System Page`
 - [ ] via wix - meet up w Jacky
