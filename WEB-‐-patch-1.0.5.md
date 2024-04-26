@@ -46,17 +46,22 @@ patch 1.0.5
 
 `ABOUT LEVELS.`
 - What it is a Level?
+
 A player-rating assigned by a coach of Ace Volleyball Academy.
 
-`Where can I see my Level?`
+- Where can I see my Level?
+
 Visit your profile to see your Level.
 Levels and experience bar change with your performance at Games and Training.
 
-`How to obtain a level?`
+- How to obtain a level?
+
 Levels will only be assigned to players with an account and a profile picture with a clearly recognisible face on our website and players that attended our events.
 
-`Can I sign up for higher or lower levels event? `
+- Can I sign up for higher or lower levels event?
+
 You can sign up for events on your own skill level or ONE level higher or lower. However, we prioritize players on those specific levels (and position) and it's possible that you will be waitlisted.
 
 `Levels UI`
+
 TBD - no idea how to make it yet, if u have an idea just shoot it there
