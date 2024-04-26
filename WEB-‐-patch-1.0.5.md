@@ -26,6 +26,7 @@ patch 1.0.5
 
 ### `Gallery Page`
 - [ ] via wix - https://yokage37.wixsite.com/my-site/avagallery
+- [ ] https://drive.google.com/drive/folders/1BfNx8vshVJi9HmIq-BmYmAQMfPtsDT1k?usp=drive_link
 
 ### `Our System Page`
 - [ ] via wix - https://yokage37.wixsite.com/my-site/oursystem
