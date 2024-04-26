@@ -60,7 +60,7 @@ Levels will only be assigned to players with an account and a profile picture wi
 
 - Can I sign up for higher or lower levels event?
 
-You can sign up for events on your own skill level or ONE level higher or lower. However, we prioritize players on those specific levels (and position) and it's possible that you will be waitlisted.
+You can sign up for events on your own skill level or ONE level higher or lower. However, we prioritize players on those specific levels (and positions) and it's possible that you will be waitlisted.
 
 `Levels UI`
 
