@@ -29,4 +29,34 @@ patch 1.0.5
 
 ### `Our System Page`
 - [ ] via wix - https://yokage37.wixsite.com/my-site/oursystem
+- [ ] same text, just use a diff example - updated example
 
+`Profile requirements`
+- Your display name matches your real name
+- A clear and recognizable profile picture 
+- Valid date of birth
+
+!!! If your profile is missing your name and recognizable profile picture we will not be able to assign you a Level.
+
+!!! If you get to participate in a higher level event, there is a possibility of being waitlisted.
+
+!!! If you fail to attend an event after confirming your participation, please note that you will be responsible for covering the cost of the event for any future instance of flaking.
+
+`EXAMPLE`: screenshot of a presentable profile
+
+`ABOUT LEVELS.`
+- What it is a Level?
+A player-rating assigned by a coach of Ace Volleyball Academy.
+
+`Where can I see my Level?`
+Visit your profile to see your Level.
+Levels and experience bar change with your performance at Games and Training.
+
+`How to obtain a level?`
+Levels will only be assigned to players with an account and a profile picture with a clearly recognisible face on our website and players that attended our events.
+
+`Can I sign up for higher or lower levels event? `
+You can sign up for events on your own skill level or ONE level higher or lower. However, we prioritize players on those specific levels (and position) and it's possible that you will be waitlisted.
+
+`Levels UI`
+TBD - no idea how to make it yet, if u have an idea just shoot it there
