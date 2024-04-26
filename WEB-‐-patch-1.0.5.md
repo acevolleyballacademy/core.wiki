@@ -30,7 +30,6 @@ patch 1.0.5
 
 ### `Our System Page`
 - [ ] via wix - https://yokage37.wixsite.com/my-site/oursystem
-- [ ] same text, just use a diff example - updated example
 
 `Profile requirements`
 - Your display name matches your real name
