@@ -7,10 +7,10 @@ patch 1.0.5
 
 ### `Player profile level 5+`
 - [ ] if a player picks a primary position, that position will be removed from secondary
-- [ ] the positions make them stationary - one has to be primary and will stay on top, the other one will be secondary and will stay second
+- [ ] make the positions stationary - one has to be primary and will stay on top, the other one will be secondary and will stay second
 
 ### `Player profile`
-- [ ] invalid age badge update - add text to invalid profile pic
+- [ ] invalid age badge update - add text to invalidate profile pic + change the invalidation email a bit
 
 ### `Registration`
 - [ ] enter just birth year, easier for players
@@ -18,7 +18,7 @@ patch 1.0.5
 
 ### `Event`
 - [x] player status in event - add flaked
-- [ ] player status in event - update "assisted" to "attended"
+- [x] player status in event - update "assisted" to "attended"
 - [x] make waitlist private
 - [ ] when event is closed - update disclaimer
 
