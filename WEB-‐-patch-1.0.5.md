@@ -12,7 +12,7 @@ patch 1.0.5
 ### `Player profile`
 - [ ] invalid age badge update - add text to invalidate profile pic + change the invalidation email a bit
 
-### `Registration`
+### `Account Registration`
 - [ ] enter just birth year, easier for players
 - [x] badges will be just U18 or Adults instead of exact years
 
@@ -21,6 +21,7 @@ patch 1.0.5
 - [x] player status in event - update "assisted" to "attended"
 - [x] make waitlist private
 - [x] when event is closed - update disclaimer
+- [ ] add flake list on event, players that flaked will be moved there and the list is not annonymous
 
 - Registration for the event is now closed for those already signed up. If you need to cancel your participation, please reach out directly to the coach or organizer. However, new players can still sign up.
 
