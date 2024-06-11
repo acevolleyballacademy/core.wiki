@@ -6,8 +6,7 @@ patch 1.0.5
 - [ ] validating players pfp - still sends invalid email
 
 ### `Player profile level 5+`
-- [ ] if a player picks a primary position, that position will be removed from secondary
-- [ ] make the positions stationary - one has to be primary and will stay on top, the other one will be secondary and will stay second
+- [x] make the positions stationary - one has to be primary and will stay on top, the other one will be secondary and will stay second
 
 ### `Player profile`
 - [ ] invalid age badge update - add text to invalidate profile pic + change the invalidation email a bit
@@ -25,12 +24,15 @@ patch 1.0.5
 
 - Registration for the event is now closed for those already signed up. If you need to cancel your participation, please reach out directly to the coach or organizer. However, new players can still sign up.
 
+### `Navigation Bar Update`
+- [ ] copy facebook both mobile version and pc version
+
 ### `Gallery Page`
-- [ ] via wix - https://yokage37.wixsite.com/my-site/avagallery
-- [ ] https://drive.google.com/drive/folders/1BfNx8vshVJi9HmIq-BmYmAQMfPtsDT1k?usp=drive_link
+- [x] via wix - https://yokage37.wixsite.com/my-site/avagallery
+- [x] https://drive.google.com/drive/folders/1BfNx8vshVJi9HmIq-BmYmAQMfPtsDT1k?usp=drive_link
 
 ### `Our System Page`
-- [ ] via wix - https://yokage37.wixsite.com/my-site/oursystem
+- [x] via wix - https://yokage37.wixsite.com/my-site/oursystem
 
 `Profile requirements`
 - Your display name matches your real name
