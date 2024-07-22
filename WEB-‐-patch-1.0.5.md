@@ -24,8 +24,9 @@ patch 1.0.5
 
 - Registration for the event is now closed for those already signed up. If you need to cancel your participation, please reach out directly to the coach or organizer. However, new players can still sign up.
 
-### `Navigation Bar Update`
-- [ ] copy facebook both mobile version and pc version
+### `Navigation Bar Update - copy facebook`
+- [x] mobile version
+- [ ] pc version
 
 ### `Gallery Page`
 - [x] via wix - https://yokage37.wixsite.com/my-site/avagallery
