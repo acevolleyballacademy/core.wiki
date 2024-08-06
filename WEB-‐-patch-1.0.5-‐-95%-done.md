@@ -3,16 +3,10 @@ patch 1.0.5
 ### `bugs`
 - [x] invalidating profile doesnt work
 - [x] org / coach cant sign up for the event
-- [ ] validating players pfp - still sends invalid email
 
 ### `Player profile level 5+`
 - [x] make the positions stationary - one has to be primary and will stay on top, the other one will be secondary and will stay second
 
-### `Player profile`
-- [ ] invalid age badge update - add text to invalidate profile pic + change the invalidation email a bit
-
-### `Account Registration`
-- [ ] enter just birth year, easier for players
 - [x] badges will be just U18 or Adults instead of exact years
 
 ### `Event`
@@ -20,13 +14,11 @@ patch 1.0.5
 - [x] player status in event - update "assisted" to "attended"
 - [x] make waitlist private
 - [x] when event is closed - update disclaimer
-- [ ] add flake list on event, players that flaked will be moved there and the list is not annonymous
 
 - Registration for the event is now closed for those already signed up. If you need to cancel your participation, please reach out directly to the coach or organizer. However, new players can still sign up.
 
 ### `Navigation Bar Update - copy facebook`
 - [x] mobile version
-- [ ] pc version
 
 ### `Gallery Page`
 - [x] via wix - https://yokage37.wixsite.com/my-site/avagallery
