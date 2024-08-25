@@ -2,7 +2,7 @@
 
 ### `bugs`
 - [x] validating players pfp - still sends invalid email
-- [ ] confirmation email not sending sometimes
+- [x] confirmation email not sending sometimes
 
 ### `Player profile`
 - [x] invalid age badge update - add text to invalidate profile pic + change the invalidation email a bit
@@ -12,8 +12,7 @@
 - [x] change text of "registration closed" to “Cancellation period is closed. However you can still sign up. If you need to cancel, contact the coach/organizer directly"
 
 ### `Event finances`
-- [ ] add bot - U18 / student / Adult
-- [ ] add a checkbox next to each event for Finance Role to check if the money was sent
+- [x] add a checkbox next to each event for Finance Role to check if the money was sent
 - [x] montly income report - admin dashboard
 - [x] add finance role
 
