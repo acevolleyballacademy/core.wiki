@@ -15,16 +15,16 @@
 - by marking the player as "paid" one ace membership token will be removed from their profile
 
 Tier 1 Membership
-- 8 weekly events
-- duration 5 weeks
+- 8 Ace Tokens
+- expire date 5 weeks
 
 Tier 2 Membership
-- 24 weekly events
-- duration 15 weeks
+- 24 Ace Tokens
+- expire date 15 weeks
 
 Tier 3 Membership
-- 48 weekly events
-- duration 30 weeks
+- 48 Ace Tokens
+- expire date 30 weeks
 
 U18
 - T1 - 1040 czk
