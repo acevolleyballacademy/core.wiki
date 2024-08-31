@@ -11,8 +11,8 @@
 
 ### `MEMBERSHIPS`
 - each player can be assigned a badge with a timer
-- player with a membership badge will have some sort of verification
-- player with a badge will have some sort of checkboxes on their profile visible for them and coaches / orgs
+- player with a membership badge will have some sort of verification for the coaches to see
+- by marking the player as "paid" one ace membership token will be removed from their profile
 
 Tier 1 Membership
 - 8 weekly events
@@ -42,3 +42,6 @@ Adult
 - T3 - 6960 czk
 
 ### `MEMBERSHIPS Page`
+![Desktop Screenshot 2024 08 31 - 17 37 23 89](https://github.com/user-attachments/assets/31d854d6-8952-409c-9693-9a608ff236ba)
+
+
