@@ -16,32 +16,29 @@
 
 Tier 1 Membership
 - 8 weekly events
-- 1 special event (apa, opengym)
 - duration 5 weeks
 
 Tier 2 Membership
 - 24 weekly events
-- 3 special event (apa, opengym)
 - duration 15 weeks
 
 Tier 3 Membership
 - 48 weekly events
-- 6 special events
 - duration 30 weeks
 
 U18
-- T1 - 1200czk
-- T2 - 3360czk
-- T3 - 6240czk
+- T1 - 1040 czk
+- T2 - 2880 czk
+- T3 - 5040 czk
 
 Student
-- T1 - 1420czk
-- T2 - 4020czk
-- T3 - 7560czk 
+- T1 - 1200 czk
+- T2 - 3360 czk
+- T3 - 6000 czk 
 
 Adult		
-- T1 - 1600czk
-- T2 - 4560czk
-- T3 - 8640czk
+- T1 - 1360 czk
+- T2 - 3780 czk
+- T3 - 6960 czk
 
 ### `MEMBERSHIPS Page`
