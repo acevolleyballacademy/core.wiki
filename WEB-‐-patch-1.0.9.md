@@ -1,2 +1,2 @@
 ### `users page`
--[ ] filter for students and adults as well
+- [ ] filter for students and adults as well
