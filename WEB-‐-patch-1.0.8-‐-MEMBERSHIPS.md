@@ -39,6 +39,14 @@ Adult
 - T3 - 6960 czk
 
 ### `MEMBERSHIPS Page`
-![Desktop Screenshot 2024 08 31 - 17 37 23 89](https://github.com/user-attachments/assets/31d854d6-8952-409c-9693-9a608ff236ba)
+Ace Memberships
+Welcome to Ace Memberships! We offer a flexible membership program designed to fit your volleyball needs. Choose from three membership tiers, each providing a set number of tokens. These tokens can be exchanged for access to our weekly events, with each token representing one event.
 
+How It Works:
+Select Your Membership Tier: Choose from one of our three tiers based on the number of tokens you need.
+Make Your Payment: Send the payment for your chosen membership tier to account number 269096973/0600. Include the following details in the payment description:
+Your Name
+Membership Tier
+Your Age Category
+Receive Your Membership: You will receive your membership and tokens within 3 working days after your payment is processed.
 
