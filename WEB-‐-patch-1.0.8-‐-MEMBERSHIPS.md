@@ -38,15 +38,31 @@ Adult
 - T2 - 3780 czk
 - T3 - 6960 czk
 
-### `MEMBERSHIPS Page`
+### `ACE MEMBERSHIPS Page`
 Ace Memberships
 Welcome to Ace Memberships! We offer a flexible membership program designed to fit your volleyball needs. Choose from three membership tiers, each providing a set number of tokens. These tokens can be exchanged for access to our weekly events, with each token representing one event.
 
 How It Works:
-Select Your Membership Tier: Choose from one of our three tiers based on the number of tokens you need.
-Make Your Payment: Send the payment for your chosen membership tier to account number 269096973/0600. Include the following details in the payment description:
-Your Name
-Membership Tier
-Your Age Category
-Receive Your Membership: You will receive your membership and tokens within 3 working days after your payment is processed.
+- **Select Your Membership Tier**: Choose from one of our three tiers based on the number of tokens you need.
+
+- **Payment**: Send the payment for your chosen membership tier to account number 269096973/0600. Include the following details in the payment description: Full Name, Membership Tier, Age Category (U18, S, Adult)
+
+You should receive your membership and tokens within 3 working days after your payment is processed.
+
+
+Membership Rules:
+
+Official Name: The name provided must be the official name and match the name registered on our website.
+Age Accuracy: The age provided must be accurate and truthful.
+Expiry Date: Each membership token comes with an expiry date, so please plan your events accordingly.
+Single Membership: Only one active membership is allowed per individual at any given time. Multiple memberships cannot be held simultaneously.
+Non-Transferable: Memberships and tokens are non-transferable and cannot be shared or sold to others.
+Refunds: Membership fees are non-refundable once payment is processed. Ensure you select the correct membership tier and quantity before completing your purchase.
+Changes and Cancellations: Any changes to your membership or cancellation requests must be communicated directly to Ace Volleyball Academy through the provided contact channels.
+Adherence to Policies: All members must adhere to the policies and rules set forth by Ace Volleyball Academy, including event attendance policies and code of conduct.
+
+If you have any questions or need assistance, feel free to contact us. Enjoy your time with Ace Volleyball Academy!
+
+### `My MEMBERSHIPS Page`
+- their membership
 
