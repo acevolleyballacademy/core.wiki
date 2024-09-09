@@ -58,6 +58,7 @@ Expiry Date: Each membership token comes with an expiry date, so please plan you
 Single Membership: Only one active membership is allowed per individual at any given time. Multiple memberships cannot be held simultaneously.
 Non-Transferable: Memberships and tokens are non-transferable and cannot be shared or sold to others.
 Refunds: Membership fees are non-refundable once payment is processed. Ensure you select the correct membership tier and quantity before completing your purchase.
+
 Changes and Cancellations: Any changes to your membership or cancellation requests must be communicated directly to Ace Volleyball Academy through the provided contact channels.
 Adherence to Policies: All members must adhere to the policies and rules set forth by Ace Volleyball Academy, including event attendance policies and code of conduct.
 
