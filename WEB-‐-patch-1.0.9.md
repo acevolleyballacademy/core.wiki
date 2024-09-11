@@ -19,4 +19,5 @@
 
 - [ ] membership stays out as well
 
+- [ ] new badge for Ace Volleyball Academy official players
 
