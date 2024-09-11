@@ -1,3 +1,6 @@
+### `bugs`
+- [ ] when creating an event, the prices for the event doesnt save, the admin has to edit each event again.
+
 ### `users page`
 - [ ] filter for students and adults as well
 
