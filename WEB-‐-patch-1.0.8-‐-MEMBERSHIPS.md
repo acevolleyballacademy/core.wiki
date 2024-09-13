@@ -1,10 +1,7 @@
 ## patch 1.0.8
 
 ### `Navigation Bar Update - copy facebook`
-- [ ] pc version
-
-### `Event finances`
-- [ ] add bot - U18 / student / Adult
+- [x] pc version
 
 ### `MEMBERSHIPS`
 - each player can be assigned a badge with a timer
