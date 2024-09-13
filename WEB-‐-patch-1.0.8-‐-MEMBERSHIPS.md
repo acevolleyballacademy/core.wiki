@@ -42,6 +42,13 @@ Adult
 Ace Memberships
 Welcome to Ace Memberships! We offer a flexible membership program designed to fit your volleyball needs. Choose from three membership tiers, each providing a set number of tokens. These tokens can be exchanged for access to our weekly events, with each token representing one event.
 
+
+If you have any questions or need assistance, feel free to contact us. Enjoy your time with Ace Volleyball Academy!
+
+### `My MEMBERSHIPS Page`
+- their membership status
+- payment details and bank acc (269096973/0600)
+
 How It Works:
 - **Select Your Membership Tier**: Choose from one of our three tiers based on the number of tokens you need.
 
@@ -61,9 +68,4 @@ Refunds: Membership fees are non-refundable once payment is processed. Ensure yo
 Changes and Cancellations: Any changes to your membership or cancellation requests must be communicated directly to Ace Volleyball Academy through the provided contact channels.
 Adherence to Policies: All members must adhere to the policies and rules set forth by Ace Volleyball Academy, including event attendance policies and code of conduct.
 
-If you have any questions or need assistance, feel free to contact us. Enjoy your time with Ace Volleyball Academy!
-
-### `My MEMBERSHIPS Page`
-- their membership status
-- payment details and bank acc (269096973/0600)
 
