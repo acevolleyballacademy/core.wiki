@@ -4,6 +4,9 @@
 ### `users page`
 - [ ] filter for students and adults as well
 
+### `Event finances`
+- [ ] add bot - U18 / student / Adult
+
 ### `player profile`
 - organize players information better
 
