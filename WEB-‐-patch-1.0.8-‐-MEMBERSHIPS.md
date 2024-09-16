@@ -77,3 +77,6 @@ GDPR Notice: We require your ID and age category to ensure accurate membership p
 Adherence to Policies: All members must adhere to the policies and rules set forth by Ace Volleyball Academy, including event attendance policies and code of conduct.
 
 
+Membership POP-UP after they send ID and confirm
+
+- agree w terms and condi blah blah - im writing it now, will send u tmr (just prep)
