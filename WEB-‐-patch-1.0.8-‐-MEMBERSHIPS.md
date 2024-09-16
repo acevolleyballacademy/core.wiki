@@ -77,6 +77,36 @@ GDPR Notice: We require your ID and age category to ensure accurate membership p
 Adherence to Policies: All members must adhere to the policies and rules set forth by Ace Volleyball Academy, including event attendance policies and code of conduct.
 
 
-Membership POP-UP after they send ID and confirm
+Membership POP-UP after they send ID and confirm -
 
-- agree w terms and condi blah blah - im writing it now, will send u tmr (just prep)
+`Terms And Conditions:`
+
+Owner of the Membership is entitled to attend and will have priority at any weekly event (Game/Training) organized by Ace Volleyball Academy z.s., that was specifically designed for the player’s level. 
+
+If a member signs up for an event and does not attend, his token will be deducted regardless.
+
+The member agrees that neither the staff of the ACE Volleyball Academy nor the organization as a whole shall be liable for any injuries, harm to health, or loss of property of the Participant that may occur during or as a result of participation in the sports event, except in cases of gross negligence or intentional misconduct by the staff.
+
+Memberships and tokens are non-transferable and cannot be shared or sold to others.
+
+Only one active membership is allowed per individual at any given time. Multiple memberships cannot be held simultaneously.
+
+The Member agrees to abide by all rules and instructions of the ACE Volleyball Academy staff, which includes respecting fellow members, coaches, officials, and opponents, maintaining good sportsmanship, and adhering to the rules of volleyball. The organization reserves the right to suspend or terminate membership for behavior that violates this clause.
+
+
+`Cancellation Policy:`
+
+Membership fees are non-refundable once payment is processed. Ensure  selecting the correct membership tier and quantity before completing the purchase.
+
+Any changes to the membership or cancellation requests must be communicated directly to Ace Volleyball Academy through the contact channels provided.
+
+The Member acknowledges and agrees that this membership is non-freezable. The Club does not offer the option to pause, freeze, or temporarily suspend memberships for any reason, including but not limited to vacations, work commitments, or short-term illness. Membership fees will continue to be charged throughout the membership term, and no extensions or reductions in fees will be granted for any period during which the Member is unable to participate in Club activities.
+
+`Consent to the Processing of Personal Data:`
+
+The member grants consent in accordance with Regulation (EU) 2016/679 of the European Parliament and of the Council on the protection of natural persons with regards to the processing of personal data and on the free movement of such data, hereinafter referred to as "GDPR", pursuant to Act No. 110/2019 Coll. on the processing of personal data.
+
+Consent for ACE Volleyball Academy to process and store the provided personal data and copy of the ID card. 
+
+[ ] I accept these terms and conditions. 
+
