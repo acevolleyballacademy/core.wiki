@@ -108,5 +108,5 @@ The member grants consent in accordance with Regulation (EU) 2016/679 of the Eur
 
 Consent for ACE Volleyball Academy to process and store the provided personal data and copy of the ID card. 
 
-[ ] I accept these terms and conditions. 
+[x] I accept these terms and conditions. 
 
