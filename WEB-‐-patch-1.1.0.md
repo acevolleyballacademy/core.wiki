@@ -7,7 +7,6 @@
 
 
 ### `Player profile` - NEW DESIGN
-- [ ] event stats - how many and which events attended, how many events flaked
 - [x] event activity will stay the same
 
 ### `Roles seperation`
@@ -36,13 +35,10 @@
 ### `Notifications` - same as facebook
 - instead of Discord
 - [ ] Coach / ORGs receive notifications when an events has been assigned to them
-- [ ] Coach / ORGs receive notifications when a player replies to their comment on "coaches corner"
 - [ ] Coach / ORGs receive notifications when a player joins their event
 - [ ] Coach / ORGs receive notifications when a player leaves their event
 - [ ] Coach / ORGs receive notifications when a player comments on their event
 - [ ] Players receive notification when they sign up to an event
 - [ ] Players receive notification when their event is 24 hours away
-- [ ] Players receive notification when someone comments something on the wall of the event they are signed up to
 - [ ] Players receive notification when their level is updated or EXP bar updated
-- [ ] Players receive notification when a Coach comments on their wall
-- [ ] Players receive notification when new events are posted
+- [ ] Everyone receives notification when new events are posted
