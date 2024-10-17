@@ -6,3 +6,6 @@
 
 ### `Event finances`
 - [ ] add bot - U18 / student / Adult
+
+### `main pgae`
+- [ ] slide pics main page
