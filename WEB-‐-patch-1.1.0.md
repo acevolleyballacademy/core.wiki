@@ -34,11 +34,7 @@
 
 ### `Notifications` - same as facebook
 - instead of Discord
-- [ ] Coach / ORGs receive notifications when an events has been assigned to them
-- [ ] Coach / ORGs receive notifications when a player joins their event
-- [ ] Coach / ORGs receive notifications when a player leaves their event
-- [ ] Coach / ORGs receive notifications when a player comments on their event
-- [ ] Players receive notification when they sign up to an event
-- [ ] Players receive notification when their event is 24 hours away
-- [ ] Players receive notification when their level is updated or EXP bar updated
-- [ ] Everyone receives notification when new events are posted
+- [x] Coach / ORGs receive notifications when an events has been assigned to them
+- [x] Coach / ORGs receive notifications when a player joins their event
+- [x] Coach / ORGs receive notifications when a player leaves their event
+- [x] Everyone receives notification when new events are posted
