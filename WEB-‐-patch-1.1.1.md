@@ -29,7 +29,7 @@
 - [x] explanation about our leveling system, our events, etc
 
 ### `About US` - NEW DESIGN
-- [ ] page about us
+- [x] page about us
 
 ### `All Users Page`
 - [ ] delete user (ban) - for owner role only
