@@ -29,7 +29,6 @@
 ### `Events` - NEW DESIGN
 - [x] visible "age / status" badge of players without having to open their profiles
 - [x] make age of player visible on the event for coach
-- [ ] button - send emails to all participants (mainlist only)
 
 
 ### `Notifications` - same as facebook
