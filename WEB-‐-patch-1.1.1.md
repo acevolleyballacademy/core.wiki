@@ -22,7 +22,6 @@
 - [ ] ranked / unrated - true or false - positionwise 
 
 ### `Player Profile`
-- [ ] have a wall of comment section for Coaches and ORGS to give feedback on performance and how to improve "Coaches Corner"
 - [x] update UI - mens / womens level has to be visible but locked (motivation for the player to improve to level 5+)
 
 #### Player profile - Coaches Corner
