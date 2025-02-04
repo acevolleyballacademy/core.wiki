@@ -24,17 +24,8 @@
 ### `Player Profile`
 - [x] update UI - mens / womens level has to be visible but locked (motivation for the player to improve to level 5+)
 
-#### Player profile - Coaches Corner
-- [ ] private, only Coaches, ORGs and the player can see
-- [ ] player can reply to coaches feedback (only the coach will receive a notification)
-
-- NEW: Leveling system registry - scenario - idea! will have to think it thru properly - consult w jacky
-
 ### `Our System` - NEW DESIGN
 - [x] explanation about our leveling system, our events, etc
-
-### `About US` - NEW DESIGN
-- [x] page about us
 
 ### `All Users Page`
 - [ ] delete user (ban) - for owner role only
