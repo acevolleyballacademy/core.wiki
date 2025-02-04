@@ -1,10 +1,5 @@
 ## patch 1.1.1
 
-- BUG Fixes
-- NEW: Our System - page
-- NEW: About Us - page
-- NEW: Leveling system registry
-
 ### `Events - Registration form`
 - a form after a player registers for an event
 - [ ] navigation bar (facebook) for
