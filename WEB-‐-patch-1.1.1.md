@@ -7,7 +7,13 @@
 
 ### `Events - Registration form`
 - a form after a player registers for an event
-- [x] button "Events" or "Homepage"
+- [ ] navigation bar (facebook) for
+- HomePage
+- Events
+- Gallery
+- Account
+- Settings
+
 - [ ] Registration form NEW: specific role spots - example: Game Level 6+ = 2 slots for setters / 4 slots for OH / 4 slots for MB / 2 slots for OP etc
 - [ ] button - send emails to all participants (mainlist only)
 
