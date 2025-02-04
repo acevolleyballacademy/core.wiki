@@ -23,5 +23,8 @@
 ### `Our System` - NEW DESIGN
 - [x] explanation about our leveling system, our events, etc
 
+### `Notifications`
+- [ ] when an event is cancled, notify the players
+
 ### `All Users Page`
 - [ ] delete user (ban) - for owner role only
