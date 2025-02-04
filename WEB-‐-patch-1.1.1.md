@@ -3,7 +3,7 @@
 ### `Events - Registration form`
 - a form after a player registers for an event
 - [ ] navigation bar (facebook) for
-- HomePage
+
 - Events
 - Gallery
 - Memberships Page
