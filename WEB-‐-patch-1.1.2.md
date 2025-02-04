@@ -12,3 +12,6 @@
 
 ### `Coach, ORGs and Admin`
 - [ ] a form to be able to send "mass-emails" to players registered to an event
+
+### `About US` - NEW DESIGN
+- [x] page about us
