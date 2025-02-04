@@ -6,6 +6,7 @@
 - HomePage
 - Events
 - Gallery
+- Memberships Page
 - Account
 - Settings
 
