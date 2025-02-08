@@ -1,5 +1,9 @@
 ## patch 1.1.1
 
+### `Account Verification`
+- [ ] phone verification
+- [ ] bugs with email verification
+
 ### `Events - Registration form`
 - [ ] navigation bar (facebook) for
 
