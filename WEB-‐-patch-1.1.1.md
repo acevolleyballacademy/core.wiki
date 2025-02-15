@@ -3,6 +3,7 @@
 ### `Account Verification`
 - [ ] phone verification
 - [ ] bugs with email verification
+- [ ] finacnces 2025
 
 ### `Events - Registration form`
 - [ ] navigation bar (facebook) for
