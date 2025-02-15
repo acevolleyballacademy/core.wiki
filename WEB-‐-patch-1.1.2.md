@@ -1,11 +1,14 @@
 ## patch 1.1.2
 
-### `NEW LEVELING SYSTEM`
+### `NEW LEVELING SYSTEM + NEW PLAYER PROFILE DESIGN`
 
 - a coach can give from level 1-4 or a new RANK
 
 RANKS: Gold(level 4), Platinum(level 5), Osmium(level 6), Challenger(level 7), Ace(level 8+)
 - player profile will have a rank sheet, where it will display their rank for each position - OH, OP, MB, S, L
+
+- player profile design - terka tranova
+- ranks design - terka tranova
 
 ### `Event creating`
 - [x] Coach / ORG templates - connect with accounts
