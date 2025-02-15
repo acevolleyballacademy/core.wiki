@@ -1,8 +1,14 @@
 ## patch 1.1.2
 
-
 ### `Player Profile`
-- [ ] level update history and the coach who updated it
+- [ ] statisti
+
+### `NEW LEVELING SYSTEM`
+
+- a coach can give from level 1-4 or a new RANK
+
+RANKS: Gold(level 4), Platinum(level 5), Osmium(level 6), Challenger(level 7), Ace(level 8+)
+- player profile will have a rank sheet, where it will display their rank for each position - OH, OP, MB, S, L
 
 ### `Event creating`
 - [x] Coach / ORG templates - connect with accounts
@@ -10,8 +16,8 @@
 - when Coach or ORG is assigned an event, their contact information and photo will be on the page of the event
 - when admin creates an event, they assign the Coaches and ORGs
 
-### `Coach, ORGs and Admin`
-- [ ] a form to be able to send "mass-emails" to players registered to an event
-
 ### `About US` - NEW DESIGN
 - [x] page about us
+
+### `Our Team` - NEW DESIGN
+- [ ] a page that consists our team - Terka Tranova will provide design
