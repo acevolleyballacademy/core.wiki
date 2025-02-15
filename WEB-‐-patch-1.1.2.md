@@ -1,8 +1,5 @@
 ## patch 1.1.2
 
-### `Player Profile`
-- [ ] statisti
-
 ### `NEW LEVELING SYSTEM`
 
 - a coach can give from level 1-4 or a new RANK
