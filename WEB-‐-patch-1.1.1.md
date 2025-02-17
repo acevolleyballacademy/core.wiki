@@ -22,7 +22,6 @@
 
 ### `Player Profile`
 - [x] update UI - mens / womens level has to be visible but locked (motivation for the player to improve to level 5+)
-- [ ] statistics - how many games and trainings have they attended or flaked
 
 ### `Our System` - NEW DESIGN
 - [x] explanation about our leveling system, our events, etc
