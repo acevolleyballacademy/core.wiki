@@ -19,5 +19,8 @@ RANKS: Gold(level 4), Platinum(level 5), Osmium(level 6), Challenger(level 7), A
 ### `About US` - NEW DESIGN
 - [x] page about us
 
+### `Admin Dashboard`
+- [ ] list of players with membership
+
 ### `Our Team` - NEW DESIGN
 - [ ] a page that consists our team - Terka Tranova will provide design
