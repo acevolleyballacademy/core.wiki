@@ -3,6 +3,8 @@
 ### `Account Verification`
 - [x] bugs with email verification
 - [x] finacnces 2025
+- [ ] membership rebuy bug
+
 
 ### `Events - Registration form`
 - [ ] navigation bar (facebook) for
@@ -12,8 +14,6 @@
 - Memberships Page
 - Account Profile
 - Settings
-
-- [ ] button - send emails to all participants
 
 
 ### `Events Creating`
@@ -27,7 +27,7 @@
 - [x] explanation about our leveling system, our events, etc
 
 ### `Notifications`
-- [x] when an event is cancled, notify the players
+- [x] when an event is canceled, notify the players
 - [ ] when someone requests a membership
 
 ### `All Users Page`
