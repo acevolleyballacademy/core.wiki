@@ -5,15 +5,9 @@
 - [x] finacnces 2025
 - [ ] membership rebuy bug
 
-
-### `Events - Registration form`
-- [ ] navigation bar (facebook) for
-
-- Events
-- Gallery
-- Memberships Page
-- Account Profile
-- Settings
+### `Mishas Cup`
+- [ ] when players sign up, they have to enter their team name
+- [ ] when a player is registered, their team name is visible on the website
 
 
 ### `Events Creating`
