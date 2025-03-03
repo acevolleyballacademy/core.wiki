@@ -10,6 +10,15 @@ RANKS: Gold(level 4), Platinum(level 5), Osmium(level 6), Challenger(level 7), A
 - player profile design - terka tranova
 - ranks design - terka tranova
 
+### `Events - Registration form`
+- [ ] navigation bar (facebook) for
+
+- Events
+- Gallery
+- Memberships Page
+- Account Profile
+- Settings
+
 ### `Event creating`
 - [x] Coach / ORG templates - connect with accounts
 - Database of all the Coaches and ORGs
