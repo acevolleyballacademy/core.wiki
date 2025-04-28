@@ -2,22 +2,45 @@
 
 ### `NEW LEVELING SYSTEM + NEW PLAYER PROFILE DESIGN`
 
-- a coach can give from level 1-4 or a new RANK
 
-RANKS: Gold(level 4), Platinum(level 5), Osmium(level 6), Challenger(level 7), Ace(level 8+)
-- player profile will have a rank sheet, where it will display their rank for each position - OH, OP, MB, S, L
+RANKS:
 
 - player profile design - terka tranova
-- ranks design - terka tranova
 
-### `Events - Registration form`
-- [ ] navigation bar (facebook) for
+### - Navigation bar for users
 
 - Events
 - Gallery
+- Leveling System
 - Memberships Page
 - Account Profile
 - Settings
+
+### - Navigation bar for coaches / orgs
+
+- Events
+- Gallery
+- Leveling System
+- Memberships Page
+- Account Profile
+- Admin Dashboard
+- Settings
+
+### - Navigation bar for finance
+
+- Events
+- Gallery
+- Leveling System
+- Memberships Page
+- Account Profile
+- Admin Dashboard - add finance here
+- Settings
+
+### `Notifications`
+- [ ] when someone requests a membership
+
+### `All Users Page`
+- [ ] delete user (ban) - for owner role only
 
 ### `Event creating`
 - [x] Coach / ORG templates - connect with accounts
@@ -26,10 +49,10 @@ RANKS: Gold(level 4), Platinum(level 5), Osmium(level 6), Challenger(level 7), A
 - when admin creates an event, they assign the Coaches and ORGs
 
 ### `About US` - NEW DESIGN
-- [x] page about us
+- [ ] page about us
 
 ### `Admin Dashboard`
-- [ ] list of players with membership
+- [x] list of players with membership
 
 ### `Our Team` - NEW DESIGN
 - [ ] a page that consists our team - Terka Tranova will provide design
