@@ -6,8 +6,8 @@
 - [ ] membership rebuy bug
 
 ### `Mishas Cup`
-- [ ] when players sign up, they have to enter their team name
-- [ ] when a player is registered, their team name is visible on the website
+- [x] when players sign up, they have to enter their team name
+- [x] when a player is registered, their team name is visible on the website
 
 
 ### `Events Creating`
@@ -22,7 +22,3 @@
 
 ### `Notifications`
 - [x] when an event is canceled, notify the players
-- [ ] when someone requests a membership
-
-### `All Users Page`
-- [ ] delete user (ban) - for owner role only
