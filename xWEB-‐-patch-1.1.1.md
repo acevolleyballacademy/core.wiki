@@ -3,7 +3,6 @@
 ### `Account Verification`
 - [x] bugs with email verification
 - [x] finacnces 2025
-- [ ] membership rebuy bug
 
 ### `Mishas Cup`
 - [x] when players sign up, they have to enter their team name
