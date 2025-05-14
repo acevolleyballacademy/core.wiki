@@ -65,6 +65,8 @@ Loss 0:3 → -30 MMR
 - when Coach or ORG is assigned an event, their contact information and photo will be on the page of the event
 - when admin creates an event, they assign the Coaches and ORGs
 
+- [ ] creating games - pick format = 4+2 = 4 setters, 8 hitters / 5+1 = 2 setters, 4 Mbs, 4 OHs, 2 Oppos
+
 ### `About US` - NEW DESIGN
 - [ ] page about us
 
