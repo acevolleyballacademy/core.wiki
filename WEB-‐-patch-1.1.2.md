@@ -1,14 +1,41 @@
 ## patch 1.1.2
 
-### `NEW LEVELING SYSTEM + NEW PLAYER PROFILE DESIGN`
+- [ ] bug - when creating a ranked event, after i publish the event it turns back into a normal event - so i have to edit each event again to change it into ranked
 
+- [ ] membership bug - when a player used up all their memberships, it doesnt allow the player to buy a new one, urgent
 
-RANKS:
+### `LEVELING SYSTEM + NEW PLAYER PROFILE DESIGN`
 
-- player profile design - terka tranova
+Equal MMR Match (±50):
+Win 3:0 → +30 MMR
+Win 3:1 → +25 MMR
+Win 3:2 → +20 MMR
+Loss 2:3 → -15 MMR
+Loss 1:3 → -20 MMR
+Loss 0:3 → -25 MMR
+
+Underdog (your team has lower avg. MMR):
+Win 3:0 → +40 MMR
+Win 3:1 → +35 MMR
+Win 3:2 → +30 MMR
+Loss 2:3 → -10 MMR
+Loss 1:3 → -15 MMR
+Loss 0:3 → -20 MMR
+
+Favorite (your team has higher avg. MMR):
+Win 3:0 → +25 MMR
+Win 3:1 → +20 MMR
+Win 3:2 → +15 MMR
+Loss 2:3 → -20 MMR
+Loss 1:3 → -25 MMR
+Loss 0:3 → -30 MMR
+
+- [ ] when a rank is assigned, start at 0% of the rank, not 50% anymore
+
+- [ ] unranked - a level for everyone who doesnt have level yet (unranked and level 1 will be diff, level 1 will be a level on its own)
 
 ### - Navigation bar for users
-
+- [ ] 
 - Events
 - Gallery
 - Leveling System
@@ -17,23 +44,13 @@ RANKS:
 - Settings
 
 ### - Navigation bar for coaches / orgs
-
+- [ ]
 - Events
 - Gallery
 - Leveling System
 - Memberships Page
 - Account Profile
-- Admin Dashboard
-- Settings
-
-### - Navigation bar for finance
-
-- Events
-- Gallery
-- Leveling System
-- Memberships Page
-- Account Profile
-- Admin Dashboard - add finance here
+- Admin Dashboard - add finance page here
 - Settings
 
 ### `Notifications`
