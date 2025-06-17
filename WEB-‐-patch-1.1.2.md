@@ -1,6 +1,6 @@
 ## patch 1.1.2
 
-- [ ] bug - when creating a ranked event, after i publish the event it turns back into a normal event - so i have to edit each event again to change it into ranked
+- [x] bug - when creating a ranked event, after i publish the event it turns back into a normal event - so i have to edit each event again to change it into ranked
 
 - [ ] membership bug - when a player used up all their memberships, it doesnt allow the player to buy a new one, urgent
 
