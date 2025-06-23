@@ -8,13 +8,16 @@ Jacky is a passionate volleyball enthusiast with a mission to share his love for
 - HigherUps + Head of Marketing - Terka Tranova (profile)
 - HigherUps + Head of Finance - Robin Nguyen
 
+
 - Our Managers
 Head of Web & App Development - Polo
 Web Developer - Arseni
 App Developer - Adam Prochazka
 Back-Office Events Manager - Terka Dzubova
 
+
 - AVA HeadCoach - Assaad Korchid
+
 
 - Our Game Orgs
 - Terka Tranova - org game level 2,3
