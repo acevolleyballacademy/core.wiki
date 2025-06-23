@@ -67,11 +67,6 @@ Loss 0:3 → -30 MMR
 
 - [ ] creating games - pick format = 4+2 = 4 setters, 8 hitters / 5+1 = 2 setters, 4 Mbs, 4 OHs, 2 Oppos
 
-### `About US` - NEW DESIGN
-- [ ] page about us
-
 ### `Admin Dashboard`
 - [x] list of players with membership
 
-### `Our Team` - NEW DESIGN
-- [ ] a page that consists our team - Terka Tranova will provide design
