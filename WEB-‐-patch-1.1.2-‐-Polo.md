@@ -30,7 +30,7 @@ Loss 2:3 → -20 MMR
 Loss 1:3 → -25 MMR
 Loss 0:3 → -30 MMR
 
-- [ ] when a rank is assigned, start at 0% of the rank, not 50% anymore
+- [x] when a rank is assigned, start at 0% of the rank, not 50% anymore
 
 - [ ] unranked - a level for everyone who doesnt have level yet (unranked and level 1 will be diff, level 1 will be a level on its own)
 
@@ -57,7 +57,7 @@ Loss 0:3 → -30 MMR
 - [ ] when someone requests a membership
 
 ### `All Users Page`
-- [ ] delete user (ban) - for owner role only
+- [x] delete user (ban) - for owner role only
 
 ### `Event creating`
 - [x] Coach / ORG templates - connect with accounts
@@ -70,3 +70,6 @@ Loss 0:3 → -30 MMR
 ### `Admin Dashboard`
 - [x] list of players with membership
 
+
+### `Admin Dashboard`
+- [ ] update - speed up users page
