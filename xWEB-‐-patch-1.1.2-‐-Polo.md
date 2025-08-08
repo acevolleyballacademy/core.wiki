@@ -2,8 +2,6 @@
 
 - [x] bug - when creating a ranked event, after i publish the event it turns back into a normal event - so i have to edit each event again to change it into ranked
 
-- [ ] membership bug - when a player used up all their memberships, it doesnt allow the player to buy a new one, urgent
-
 ### `LEVELING SYSTEM + NEW PLAYER PROFILE DESIGN`
 
 Equal MMR Match (±50):
@@ -32,29 +30,6 @@ Loss 0:3 → -30 MMR
 
 - [x] when a rank is assigned, start at 0% of the rank, not 50% anymore
 
-- [ ] unranked - a level for everyone who doesnt have level yet (unranked and level 1 will be diff, level 1 will be a level on its own)
-
-### - Navigation bar for users
-- [ ] 
-- Events
-- Gallery
-- Leveling System
-- Memberships Page
-- Account Profile
-- Settings
-
-### - Navigation bar for coaches / orgs
-- [ ]
-- Events
-- Gallery
-- Leveling System
-- Memberships Page
-- Account Profile
-- Admin Dashboard - add finance page here
-- Settings
-
-### `Notifications`
-- [ ] when someone requests a membership
 
 ### `All Users Page`
 - [x] delete user (ban) - for owner role only
@@ -65,11 +40,8 @@ Loss 0:3 → -30 MMR
 - when Coach or ORG is assigned an event, their contact information and photo will be on the page of the event
 - when admin creates an event, they assign the Coaches and ORGs
 
-- [ ] creating games - pick format = 4+2 = 4 setters, 8 hitters / 5+1 = 2 setters, 4 Mbs, 4 OHs, 2 Oppos
 
 ### `Admin Dashboard`
 - [x] list of players with membership
 
 
-### `Admin Dashboard`
-- [ ] update - speed up users page
