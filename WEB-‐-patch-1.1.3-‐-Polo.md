@@ -22,7 +22,6 @@
 - Admin Dashboard - add finance page here
 - Settings
 
-
 ### `Notifications`
 - [ ] when someone requests a membership
 
